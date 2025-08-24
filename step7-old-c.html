@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Path C Step 7 - Implementation with Claude Code</title>
+    <link rel="stylesheet" href="css/framework-base.css">
+    <link rel="stylesheet" href="css/path-c-progress.css">
+</head>
+<body class="step-7">
+    <div class="path-header">
+        <a href="welcome.html" class="home-icon" title="Return to Home">🏠</a>
+        <h2>Path C - The Architect</h2>
+    </div>
+    
+    <div class="container">
+        <div class="header">
+            <h1>💻 Step 7: Implementation with Claude Code</h1>
+            <div class="subtitle">Comprehensive Enterprise Development | ⏱️ Est. 60-90 minutes</div>
+        </div>
+        
+        <div class="progress-section">
+            <div class="progress-label">Step 7 of 8</div>
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+                <div class="progress-ticks">
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick current"></div>
+                    <div class="tick"></div>
+                </div>
+            </div>
+            <div class="progress-text">Implementation with Claude Code</div>
+        </div>
+        
+        <div class="content">
+            <div class="nav-buttons">
+                <a href="step6-c.html" class="nav-button back">← Previous Step</a>
+                <a href="step8-c.html" class="nav-button next">Next: Quality Review →</a>
+            </div>
+
+            <div class="chat-instructions">
+                <h3>💬 Chat Session Guidance</h3>
+                <div class="instruction-tabs">
+                    <div class="tab active" onclick="showTab('continuous')">Continuous Chat (Recommended)</div>
+                    <div class="tab" onclick="showTab('separated')">Separated Chat</div>
+                </div>
+                <div id="continuous" class="tab-content active">
+                    <p><strong>Best Results:</strong> Complete your entire project in one long conversation with your AI assistant. This ensures full context retention, consistent decision-making, and higher quality outputs without needing to re-explain previous decisions.</p>
+                </div>
+                <div id="separated" class="tab-content">
+                    <p>If you must use separate chats, bring the following documents from previous steps:</p>
+                    <ol>
+                        <li><strong>PVD.md</strong> (from Step 1)</li>
+                        <li><strong>PRD.md</strong> (from Step 2)</li>
+                        <li><strong>SDD.md</strong> (from Step 3)</li>
+                        <li><strong>SDP.md</strong> (from Step 4)</li>
+                        <li><strong>RMP.md</strong> (from Step 5)</li>
+                        <li><strong>MAP.md</strong> (from Step 6)</li>
+                    </ol>
+                    <p>Always reference that you're working on comprehensive development and current step number (Step 7 of 8).</p>
+                </div>
+            </div>
+
+            <div class="step-info">
+                <h2>🎯 Goal</h2>
+                <p>Hand off your comprehensive enterprise documentation to Claude Code for professional, scalable implementation following enterprise development standards.</p>
+            </div>
+            
+            <div class="system-prompt">
+                <div class="prompt-header">
+                    <div class="prompt-title">Claude Code Enterprise Implementation Instructions - System Prompt</div>
+                    <button class="copy-button" onclick="copyPrompt(this)">Copy</button>
+                </div>
+                <div class="prompt-content">
+                    <pre>You're ready for enterprise-grade implementation with Claude Code.
+
+**STARTING ENTERPRISE DEVELOPMENT:**
+1. Open terminal/command prompt
+2. Create project directory for your enterprise application
+3. Type: `claude` to open Claude Code
+
+**ENTERPRISE IMPLEMENTATION MESSAGE:**
+Paste this to Claude Code:
+
+"I have comprehensive documentation for an enterprise [YOUR PROJECT TYPE] that requires professional implementation. I've completed extensive planning including architecture, security, and scalability considerations. Here are my documents:
+
+[PASTE YOUR PVD.md HERE]
+[PASTE YOUR PRD.md HERE]
+[PASTE YOUR SDD.md HERE]
+[PASTE YOUR SDP.md HERE]
+[PASTE YOUR MAP.md HERE]
+[PASTE YOUR RMP.md HERE]
+
+Please implement this as an enterprise-grade application with:
+- Scalable architecture
+- Security best practices
+- Comprehensive error handling
+- Performance optimization
+- Professional code documentation
+- Automated testing
+
+Use 'one ticket at a time' methodology. I'm non-technical but need enterprise quality."
+
+**Enterprise Development with Claude Code:**
+1. **ARCHITECTURE:** Claude Code implements scalable patterns
+2. **SECURITY:** Built-in security measures from the start
+3. **TESTING:** Automated test suites for reliability
+4. **MONITORING:** Performance tracking and logging
+5. **DOCUMENTATION:** Enterprise-level code documentation
+6. **DEPLOYMENT:** Production-ready configuration
+
+**ENTERPRISE STANDARDS CLAUDE CODE FOLLOWS:**
+- Microservices or modular architecture
+- Database optimization and indexing
+- API rate limiting and authentication
+- Comprehensive logging and monitoring
+- CI/CD pipeline configuration
+- Load balancing considerations
+
+**ENTERPRISE COMMUNICATION WITH CLAUDE CODE:**
+- "Implement with horizontal scaling in mind"
+- "Add comprehensive audit logging"
+- "Include database migration scripts"
+- "Set up monitoring dashboards"
+- "Create API documentation"
+- "Implement caching strategies"
+
+---
+**ENTERPRISE DIALOGUE EXAMPLE:**
+
+You: "Let's implement the user management system with enterprise security."
+
+Claude Code: "I'll implement a robust user management system with:
+- JWT authentication with refresh tokens
+- Role-based access control (RBAC)
+- Password hashing with bcrypt
+- Account lockout after failed attempts
+- Audit logging for all actions
+- GDPR compliance features"
+
+You: "Make sure it can handle thousands of concurrent users."
+
+Claude Code: "I'll add:
+- Connection pooling
+- Redis caching for sessions
+- Rate limiting per user
+- Optimized database queries
+- Load testing scripts"
+
+---
+
+**ENTERPRISE FEATURES TO REQUEST:**
+- Multi-tenancy support
+- API versioning
+- Automated backups
+- Health check endpoints
+- Metrics and analytics
+- Compliance reporting
+
+**ENTERPRISE DELIVERABLES FROM CLAUDE CODE:**
+- Production-ready enterprise application
+- Scalable microservices/modular architecture
+- Comprehensive test suites (unit, integration, e2e)
+- CI/CD pipeline configuration
+- Infrastructure as Code (IaC) templates
+- API documentation with OpenAPI/Swagger
+- Security audit report
+- Performance benchmarks
+- Deployment playbooks
+- Operations manual
+- Disaster recovery procedures
+
+---
+**ENTERPRISE CHECKLIST - Ask Claude Code:**
+
+"Please verify enterprise readiness:"
+- [ ] Scalable to 10,000+ users?
+- [ ] Security measures implemented?
+- [ ] Database optimized and indexed?
+- [ ] API rate limiting configured?
+- [ ] Monitoring and logging active?
+- [ ] Automated tests passing?
+- [ ] Documentation complete?
+- [ ] Deployment scripts ready?
+- [ ] Backup strategy implemented?
+- [ ] Ready for enterprise QA?
+
+🏆 **Enterprise Pro Tip:** Ask Claude Code to "Create a system architecture diagram" to visualize your application structure</pre>
+                </div>
+            </div>
+            
+            <p><strong>📄 Output:</strong> Enterprise-grade application with professional architecture, comprehensive testing, security measures, and complete documentation ready for corporate deployment.</p>
+            
+            <p><strong>⚠️ Important:</strong> Enterprise applications require thorough implementation. Claude Code will help ensure your application meets corporate standards for security, scalability, and maintainability.</p>
+            
+            <div class="bottom-navigation">
+                <a href="step6-c.html" class="nav-button-bottom prev">← Previous Step</a>
+                <a href="step8-c.html" class="nav-button-bottom">Next Step →</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showTab(tabName) {
+            // Hide all tab contents
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(content => content.classList.remove('active'));
+
+            // Remove active class from all tabs
+            const tabs = document.querySelectorAll('.tab');
+            tabs.forEach(tab => tab.classList.remove('active'));
+
+            // Show selected tab content
+            document.getElementById(tabName).classList.add('active');
+
+            // Add active class to clicked tab
+            event.target.classList.add('active');
+        }
+
+        function copyPrompt(button) {
+            const promptContent = button.parentElement.nextElementSibling.querySelector('pre').textContent;
+            navigator.clipboard.writeText(promptContent).then(() => {
+                button.textContent = 'Copied!';
+                setTimeout(() => {
+                    button.textContent = 'Copy';
+                }, 2000);
+            });
+        }
+    </script>
+</body>
+</html>

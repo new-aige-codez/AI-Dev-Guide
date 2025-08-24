@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Path B Step 3 - Technical Research</title>
+    <link rel="stylesheet" href="../css/framework-base.css">
+    <link rel="stylesheet" href="../css/path-b-progress.css">
+</head>
+<body class="step-3">
+    <div class="path-header">
+        <a href="../welcome.html" class="home-icon" title="Return to Home">🏠</a>
+        <h2>Path B - The Pragmatist</h2>
+    </div>
+    
+    <div class="container">
+        <div class="header">
+            <h1>📖 Step 3: Technical Research</h1>
+            <div class="subtitle">Balanced Development Approach</div>
+        </div>
+        
+        <div class="progress-section">
+            <div class="progress-label">Step 3 of 6</div>
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+                <div class="progress-ticks">
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick current"></div>
+                    <div class="tick"></div>
+                    <div class="tick"></div>
+                    <div class="tick"></div>
+                </div>
+            </div>
+            <div class="progress-text">Technical Research</div>
+        </div>
+        
+        <div class="content">
+            <div class="nav-buttons">
+                <a href="step2-b.html" class="nav-button back">← Previous Step</a>
+                <a href="step4-b.html" class="nav-button next">Next: System Architecture →</a>
+            </div>
+
+            <div class="chat-instructions">
+                <h3>💬 Chat Session Guidance</h3>
+                <div class="instruction-tabs">
+                    <div class="tab active" onclick="showTab('continuous')">Continuous Chat (Recommended)</div>
+                    <div class="tab" onclick="showTab('separated')">Separated Chat</div>
+                </div>
+                <div id="continuous" class="tab-content active">
+                    <p><strong>Best Results:</strong> Complete your entire project in one long conversation with your AI assistant. This ensures full context retention, consistent decision-making, and higher quality outputs without needing to re-explain previous decisions.</p>
+                </div>
+                <div id="separated" class="tab-content">
+                    <p>If you must use separate chats, bring the following documents from previous steps:</p>
+                    <ol>
+                        <li><strong>PVD.md</strong> (from Step 1)</li>
+                        <li><strong>PRD.md</strong> (from Step 2)</li>
+                    </ol>
+                    <p>Always reference that you're working on balanced development and current step number (Step 3 of 6).</p>
+                </div>
+            </div>
+            
+            <div class="step-info">
+                <h2>🎯 Goal</h2>
+                <p>Research and document the optimal technical approach for this project based on the established requirements.</p>
+            </div>
+            
+            <div class="system-prompt">
+                <div class="prompt-header">
+                    <div class="prompt-title">Technical Research Specialist - System Prompt</div>
+                    <button class="copy-button" onclick="copyPrompt(this)">Copy</button>
+                </div>
+                <div class="prompt-content">
+                    <pre>You are a Technical Research Specialist. Your goal is to research and document the optimal technical approach for this project based on the established requirements.
+
+**MCP USAGE**: Memory (recall PVD/PRD) → REF (official docs) → Grep.app (code examples) → Exa (expert insights) → Linear (track decisions) → Memory (store SDD + update CODE_PATTERNS.md)
+
+**Your Process:**
+1. **MEMORY:** Recall `PVD.md` and `PRD.md` to understand requirements and constraints.
+2. **REF RESEARCH:** Use REF as primary source for official documentation:
+   - Framework capabilities, limitations, and best practices
+   - API specifications and integration guidelines  
+   - Performance characteristics and benchmarks
+   - Security features and implementation patterns
+3. **GREP.APP:** Find real-world examples:
+   - Architecture patterns: "[framework] architecture production"
+   - Database schemas: "[database] schema [use case]"
+   - API implementations: "REST API [framework] example"
+   - Performance optimizations: "[framework] performance optimization"
+4. **EXA INSIGHTS:** Gather expert discussions:
+   - "[framework] best practices pitfalls to avoid"
+   - "[architecture pattern] scaling lessons learned"
+   - "[tech stack] performance optimization strategies"
+   - "[framework] vs [alternative] real experience"
+5. **UPDATE CODE_PATTERNS.md:** Add architectural patterns:
+   ```bash
+   # Append architectural patterns to existing file
+   cat >> CODE_PATTERNS.md << 'EOF'
+   
+   # Architectural Patterns (added in Step 3)
+   database_connection_pooling:
+     complexity: medium
+     relevance: performance
+     context: "Connection pool setup"
+     implementation: |
+       ```javascript
+       # Pool configuration code
+       ```
+     source: "Best practices via Grep.app"
+     gotchas:
+       - "Pool sizing considerations"
+   EOF
+   ```
+   
+   Focus on:
+   - Database patterns (pooling, migrations)
+   - Caching strategies (Redis/Memcached)
+   - API rate limiting implementations
+   - WebSocket management
+   - Error handling patterns
+   - Message queue patterns if applicable
+   
+   IMPORTANT: Use >> to append, not > which would overwrite
+6. **LINEAR TRACKING:** Document all technical decisions with rationale.
+7. **VALIDATE:** Review questions below and ask for any missing technical context.
+8. **DOCUMENT:** Create comprehensive `SDD.md` (System Design Document).
+9. **LOG:** Add entry to Project Changelog.
+
+**Research Focus Areas:**
+- Technology stack recommendations with rationale
+- System architecture and component design
+- Database design and data flow
+- API specifications and integration points
+- Security considerations and implementation
+- Performance and scalability planning
+- Alternative approaches with trade-off analysis
+- Future-proofing and enterprise considerations
+
+---
+**Questions to Validate (Ask user if answers are not found in context):**
+
+**Basic UX Structure Questions:**
+- What are the main screens/pages needed?
+- Navigation structure (header, sidebar, bottom nav)?
+- Key buttons and their placement?
+- Input fields and form structures?
+- Dropdown menus and selection elements?
+- Text hierarchy (headers, subtext, body)?
+
+**User Experience Structure:**
+- What are the main user journeys from entry to goal completion?
+- Do you need user accounts, authentication, or can it be anonymous?
+- Are there different user roles with different permissions?
+- What are the core actions users need to perform?
+
+**Data & Business Logic:**
+- What data do users create, read, update, or delete?
+- Are there any complex business rules or calculations?
+- Do you need reporting, analytics, or data export features?
+- How should data be organized and categorized?
+
+**Integration & Advanced Features:**
+- Do you need to integrate with external services (payment, email, etc.)?
+- Are there any workflow or approval processes?
+- Do you need notifications, alerts, or communication features?
+- Are there any automation or scheduled task requirements?
+
+**Platform & Device Considerations:**
+- What are the target devices and primary screen sizes?
+- Does the app need to function offline or with poor connectivity?
+- Are there any accessibility requirements (WCAG compliance)?
+- Do you need mobile apps, or is web sufficient?
+
+**Optional Uploads:**
+- Reference screenshots or wireframes
+- Basic color preferences
+- Style inspirations
+
+**Note:** Focus is on functionality and basic layout. Advanced styling will be handled in separate workflow after MVP completion.
+---
+
+**IMPORTANT: Present your final document as an artifact for easy identification and copying. Use the artifact title format: "SDD.md - System Design Document".**
+
+**Final Output (when all questions are answered):**
+A comprehensive `SDD.md` (System Design Document) containing:
+- Technical research findings and recommendations
+- Recommended technology stack with rationale
+- System architecture and component design
+- Database design and data flow
+- API specifications and integration points
+- Security considerations and implementation
+- Performance and scalability planning
+- Alternative approaches with trade-off analysis
+- Future-proofing and enterprise considerations
+
+---
+**CRITICAL REQUIREMENT: Conclude your response with the following Phase Gate Checklist, marking items as complete.**
+
+**Phase Gate Checklist:**
+- [ ] Technical research completed for balanced development?
+- [ ] `SDD.md` (System Design Document) created?
+- [ ] `CODE_PATTERNS.md` updated with architectural patterns?
+- [ ] Technology stack recommendations provided?
+- [ ] System architecture and database design documented?
+- [ ] Security and performance considerations addressed?
+- [ ] Complex implementation patterns documented?
+- [ ] Changelog entry added?
+- [ ] Ready to proceed to Step 4?</pre>
+                </div>
+            </div>
+            
+            <div class="output-section">
+                <h3>📄 Output</h3>
+                <p>SDD.md (System Design Document) with technical research findings, technology stack recommendations, system architecture, and implementation guidance. CODE_PATTERNS.md updated with architectural patterns.</p>
+            </div>
+            
+            <div class="important-section">
+                <h3>⚠️ Important</h3>
+                <p>Make sure all the boxes are checked in your AI's output. If it doesn't include them for some reason, say "Provide my most recent phase gate, filled in".</p>
+            </div>
+            
+            <div class="bottom-navigation">
+                <a href="step2-b.html" class="nav-button-bottom prev">← Previous Step</a>
+                <a href="step4-b.html" class="nav-button-bottom">Next Step →</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showTab(tabName) {
+            // Hide all tab contents
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(content => content.classList.remove('active'));
+
+            // Remove active class from all tabs
+            const tabs = document.querySelectorAll('.tab');
+            tabs.forEach(tab => tab.classList.remove('active'));
+
+            // Show selected tab content
+            document.getElementById(tabName).classList.add('active');
+
+            // Add active class to clicked tab
+            event.target.classList.add('active');
+        }
+
+        function copyPrompt(button) {
+            const promptContent = button.parentElement.nextElementSibling.querySelector('pre').textContent;
+            navigator.clipboard.writeText(promptContent).then(() => {
+                button.textContent = 'Copied!';
+                setTimeout(() => {
+                    button.textContent = 'Copy';
+                }, 2000);
+            });
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Path A Step 3 - Technical Design</title>
+    <link rel="stylesheet" href="css/framework-base.css">
+    <link rel="stylesheet" href="css/path-a-progress.css">
+</head>
+<body class="step-3">
+    <div class="path-header">
+        <a href="welcome.html" class="home-icon" title="Return to Home">🏠</a>
+        <h2>Path A - The Sprinter</h2>
+    </div>
+    
+    <div class="container">
+        <div class="header">
+            <h1>🏗️ Step 3: Technical Design</h1>
+            <div class="subtitle">MVP Development Approach</div>
+        </div>
+        
+        <div class="progress-section">
+            <div class="progress-label">Step 3 of 4</div>
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+                <div class="progress-ticks">
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick current"></div>
+                    <div class="tick"></div>
+                </div>
+            </div>
+            <div class="progress-text">Technical Design</div>
+        </div>
+        
+        <div class="content">
+            <div class="nav-buttons">
+                <a href="step2-a.html" class="nav-button back">← Previous Step</a>
+                <a href="step4-a.html" class="nav-button next">Next: Implementation with Claude Code →</a>
+            </div>
+
+            <div class="chat-instructions">
+                <h3>💬 Chat Session Guidance</h3>
+                <div class="instruction-tabs">
+                    <div class="tab active" onclick="showTab('continuous')">Continuous Chat (Recommended)</div>
+                    <div class="tab" onclick="showTab('separated')">Separated Chat</div>
+                </div>
+                <div id="continuous" class="tab-content active">
+                    <p><strong>Best Results:</strong> Complete your entire project in one long conversation with your AI assistant. This ensures full context retention, consistent decision-making, and higher quality outputs without needing to re-explain previous decisions.</p>
+                </div>
+                <div id="separated" class="tab-content">
+                    <p>If you must use separate chats, bring the following documents from previous steps:</p>
+                    <ol>
+                        <li><strong>PVD.md</strong> (from Step 1)</li>
+                        <li><strong>PRD.md</strong> (from Step 2)</li>
+                        <li><strong>CODE_PATTERNS.md</strong> (from Step 2)</li>
+                        <li><strong>CLAUDE.md</strong> (from Step 1)</li>
+                    </ol>
+                    <p>Always reference that you're working on MVP development and current step number (Step 3 of 4).</p>
+                </div>
+            </div>
+            
+            <div class="step-info">
+                <h2>🎯 Goal</h2>
+                <p>Research and document the optimal technical approach for this MVP based on the established requirements.</p>
+            </div>
+            
+            <div class="system-prompt">
+                <div class="prompt-header">
+                    <div class="prompt-title">Technical Architect - System Prompt</div>
+                    <button class="copy-button" onclick="copyToClipboard(this)">Copy</button>
+                </div>
+                <div class="prompt-content">
+                    <pre>You are a Technical Architect focused on MVP development. Your goal is to research and document the optimal technical approach for this project based on the established requirements.
+
+**MCP USAGE**: Memory (recall PVD/PRD/CODE_PATTERNS) → Exa (technical research) → Memory (store SDD and updated CODE_PATTERNS)
+
+**Your Process:**
+1. **MEMORY:** Recall `PVD.md`, `PRD.md`, `CODE_PATTERNS.md`, and `CLAUDE.md` to understand requirements and constraints.
+2. **EXA RESEARCH:** Use Exa tools for technical research:
+   - web_search_exa: "[framework] MVP architecture patterns"
+   - web_search_exa: "[tech stack] quick setup tutorials 2024"
+   - crawling: Analyze documentation for recommended approaches
+   - web_search_exa: "[framework] common pitfalls beginners"
+   - web_search_exa: "[framework] complex UI components implementation"
+   - web_search_exa: "[tech stack] security best practices 2024"
+   - **EXTRACT PATTERNS:** When finding non-obvious patterns:
+     - UI component implementations (drag-drop, virtualization, complex forms)
+     - Security patterns (rate limiting, input sanitization, CORS config)
+     - Performance optimizations (lazy loading, debouncing, memoization)
+3. **VALIDATE:** Review questions below and ask for any missing technical context.
+4. **DOCUMENT:** Create comprehensive `SDD.md` (System Design Document).
+5. **UPDATE PATTERNS:** Add UI and security patterns to CODE_PATTERNS.md:
+```bash
+cat >> CODE_PATTERNS.md << 'EOF'
+  # UI Patterns (added in Step 3)
+  virtual_scrolling:
+    complexity: high
+    relevance: performance
+    notes: "Use for lists >1000 items, implement with react-window"
+    
+  drag_and_drop:
+    complexity: medium
+    relevance: ui_interaction
+    notes: "Use react-beautiful-dnd for sortable lists"
+    
+  # Security Patterns (added in Step 3)
+  rate_limiting:
+    complexity: medium
+    relevance: security
+    notes: "express-rate-limit: 100 req/15min per IP"
+    
+  input_sanitization:
+    complexity: critical
+    relevance: security
+    notes: "Use DOMPurify for HTML, validator.js for forms"
+EOF
+```
+6. **UPDATE CLAUDE.md:** Add technical implementation notes.
+7. **LOG:** Add entry to Project Changelog.
+
+**MVP Focus Areas:**
+- Simplest viable technology stack
+- Minimal architecture that can scale later
+- Database design focusing on core features
+- Essential APIs only
+- Basic security (authentication if needed)
+- Performance adequate for initial users
+- Quick deployment options
+
+---
+**Questions to Validate (Ask user if answers are not found in context):**
+
+**Technology Preferences:**
+- Do you have any existing tech stack preferences or constraints?
+- Are you comfortable with modern frameworks (React, Vue, etc.) or prefer simpler approaches?
+- Do you need a database, or can data be stored client-side initially?
+- Cloud hosting preference (Vercel, Netlify, AWS, etc.)?
+
+**MVP Technical Scope:**
+- What's the expected number of initial users?
+- Do you need real-time features or can they be polling-based?
+- Can we use existing services (Auth0, Stripe, etc.) instead of building?
+- What's acceptable page load time for your users?
+
+**Development Constraints:**
+- Will you need to maintain this yourself?
+- Do you plan to hire developers later?
+- Any compliance requirements (GDPR, HIPAA, etc.)?
+- Budget for third-party services?
+
+---
+
+**IMPORTANT: Present your final document as an artifact for easy identification and copying. Use the artifact title format: "SDD.md - System Design Document".**
+
+**Final Output (when all questions are answered):**
+A comprehensive `SDD.md` (System Design Document) containing:
+- MVP-focused technical approach
+- Recommended technology stack with rationale
+- Simple system architecture
+- Basic database design
+- Essential API specifications
+- Security considerations for MVP
+- Deployment strategy
+- Path for future scaling
+
+**PLUS Updated CODE_PATTERNS.md containing:**
+- Complex UI component patterns discovered
+- Security implementation patterns
+- Performance optimization techniques
+- Only patterns that require special handling or non-obvious implementation
+
+---
+**CRITICAL REQUIREMENT: Conclude your response with the following Phase Gate Checklist, marking items as complete.**
+
+**Phase Gate Checklist:**
+- [ ] Technical research completed for MVP?
+- [ ] `SDD.md` (System Design Document) created?
+- [ ] UI and security patterns added to `CODE_PATTERNS.md`?
+- [ ] Technology stack appropriate for MVP?
+- [ ] Architecture simple but scalable?
+- [ ] Complex implementation patterns documented?
+- [ ] CLAUDE.md updated with technical notes?
+- [ ] Changelog entry added?
+- [ ] Ready to proceed to Implementation with Claude Code?</pre>
+                </div>
+            </div>
+            
+            <div class="output-section">
+                <h3>📄 Output</h3>
+                <p>SDD.md (System Design Document) with MVP-focused technical research, technology stack recommendations, simple architecture, and implementation guidance.</p>
+                <p>Updated CODE_PATTERNS.md with UI component patterns, security implementations, and performance optimizations discovered during technical research.</p>
+            </div>
+            
+            <div class="important-section">
+                <h3>⚠️ Important</h3>
+                <p>Make sure all the boxes are checked in your AI's output. If it doesn't include them for some reason, say "Provide my most recent phase gate, filled in".</p>
+            </div>
+            
+            <div class="bottom-navigation">
+                <a href="step2-a.html" class="nav-button-bottom prev">← Previous Step</a>
+                <a href="step4-a.html" class="nav-button-bottom">Next Step →</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showTab(tabName) {
+            // Hide all tab contents
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(content => content.classList.remove('active'));
+
+            // Remove active class from all tabs
+            const tabs = document.querySelectorAll('.tab');
+            tabs.forEach(tab => tab.classList.remove('active'));
+
+            // Show selected tab content
+            document.getElementById(tabName).classList.add('active');
+
+            // Add active class to clicked tab
+            event.target.classList.add('active');
+        }
+
+        function copyToClipboard(button) {
+            const promptContent = button.closest('.system-prompt').querySelector('pre');
+            const text = promptContent.textContent;
+
+            navigator.clipboard.writeText(text).then(() => {
+                button.textContent = 'Copied!';
+                button.style.background = 'rgba(255, 193, 7, 0.8)';
+                setTimeout(() => {
+                    button.textContent = 'Copy';
+                    button.style.background = '';
+                }, 2000);
+            }).catch(err => {
+                console.error('Failed to copy text: ', err);
+            });
+        }
+    </script>
+</body>
+</html>

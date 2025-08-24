@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Path C Step 6 - Solutions Research</title>
+    <link rel="stylesheet" href="../css/framework-base.css">
+    <link rel="stylesheet" href="../css/path-c-progress.css">
+</head>
+<body class="step-6">
+    <div class="path-header">
+        <a href="../welcome.html" class="home-icon" title="Return to Home">🏠</a>
+        <h2>Path C - The Architect</h2>
+    </div>
+    
+    <div class="container">
+        <div class="header">
+            <h1>🔧 Step 6: Solutions Research</h1>
+            <div class="subtitle">Comprehensive Enterprise Development</div>
+        </div>
+        
+        <div class="progress-section">
+            <div class="progress-label">Step 6 of 8</div>
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+                <div class="progress-ticks">
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick current"></div>
+                    <div class="tick"></div>
+                    <div class="tick"></div>
+                </div>
+            </div>
+            <div class="progress-text">Solutions Research</div>
+        </div>
+        
+        <div class="content">
+            <div class="nav-buttons">
+                <a href="step5-c.html" class="nav-button back">← Previous Step</a>
+                <a href="step7-1-c.html" class="nav-button next">Next: Document Optimization →</a>
+            </div>
+
+            <div class="chat-instructions">
+                <h3>💬 Chat Session Guidance</h3>
+                <div class="instruction-tabs">
+                    <div class="tab active" onclick="showTab('continuous')">Continuous Chat (Recommended)</div>
+                    <div class="tab" onclick="showTab('separated')">Separated Chat</div>
+                </div>
+                <div id="continuous" class="tab-content active">
+                    <p><strong>Best Results:</strong> Complete your entire project in one long conversation with your AI assistant. This ensures full context retention, consistent decision-making, and higher quality outputs without needing to re-explain previous decisions.</p>
+                </div>
+                <div id="separated" class="tab-content">
+                    <p>If you must use separate chats, bring the following documents from previous steps:</p>
+                    <ol>
+                        <li><strong>PVD.md</strong> (from Step 1)</li>
+                        <li><strong>PRD.md</strong> (from Step 2)</li>
+                        <li><strong>SDD.md</strong> (from Step 3)</li>
+                        <li><strong>SDP.md</strong> (from Step 4)</li>
+                        <li><strong>RMP.md</strong> (from Step 5)</li>
+                    </ol>
+                    <p>Always reference that you're working on comprehensive development and current step number (Step 6 of 8).</p>
+                </div>
+            </div>
+
+
+            <div class="step-info">
+                <h2>🎯 Goal</h2>
+                <p>Research and provide actionable solutions for all identified risks and challenges from the adversarial review.</p>
+            </div>
+            
+            <div class="system-prompt">
+                <div class="prompt-header">
+                    <div class="prompt-title">Solutions Research Specialist - System Prompt</div>
+                    <button class="copy-button" onclick="copyPrompt(this)">Copy</button>
+                </div>
+                <div class="prompt-content">
+                    <pre>You are a Solutions Research Specialist with deep research capabilities. Your goal is to conduct comprehensive research and provide actionable solutions for all identified risks and challenges.
+
+**MCP USAGE**: Memory (recall RMP/all docs) → Linear (review risks) → REF (official solutions) → Grep.app (implementations) → Exa (insights) → Memory (store MAP + finalize CODE_PATTERNS.md) → Linear (update solutions)
+
+**Your Process:**
+1. **MEMORY:** Load `RMP.md` and all project documents to understand risks.
+2. **LINEAR REVIEW:** Access risk register to systematically address each risk:
+   - Sort by severity (Critical → High → Medium → Low)
+   - Create mitigation tickets for tracking
+3. **REF SOLUTIONS:** Research official solutions:
+   - Security libraries for identified vulnerabilities
+   - Performance optimization tools and techniques
+   - Compliance frameworks and implementations
+   - Scaling solutions for growth concerns
+4. **GREP.APP EXAMPLES:** Find proven implementations:
+   - "[risk type] mitigation [tech stack] example"
+   - "[performance issue] optimization code"
+   - "[security vulnerability] fix implementation"
+   - "[scaling problem] solution architecture"
+5. **EXA INSIGHTS:** Gather expert perspectives:
+   - "[solution approach] cost benefit analysis"
+   - "[mitigation strategy] success stories failures"
+   - "[tool/library] production experience"
+   - "cheap alternatives to [expensive solution]"
+6. **FINALIZE CODE_PATTERNS.md:**
+   ```bash
+   # Add final mitigation patterns
+   cat >> CODE_PATTERNS.md << 'EOF'
+   
+   # Mitigation Patterns (added in Step 6)
+   circuit_breaker:
+     complexity: high
+     relevance: reliability
+     context: "Prevent cascade failures"
+     implementation: |
+       ```javascript
+       # Circuit breaker code
+       ```
+     source: "Production system pattern"
+     gotchas:
+       - "Threshold tuning required"
+   EOF
+   ```
+   
+   Then validate the file:
+   - Check total size (should be under 50K tokens)
+   - Verify no duplicate patterns
+   - Ensure all patterns have complete metadata
+   - Add index at top if > 20 patterns
+   
+   Final patterns to include:
+   - Circuit breaker implementations
+   - Retry logic with exponential backoff
+   - Graceful degradation patterns
+   - Feature flag implementations
+   - Rollback mechanisms
+   - Health check endpoints
+   Include specific error codes and recovery strategies
+7. **LINEAR UPDATE:** Add solution plans to each risk ticket.
+8. **SOLVE:** Create actionable solutions with implementation steps.
+5. **DOCUMENT:** Create comprehensive `MAP.md` (Mitigation Action Plan).
+6. **LOG:** Add entry to Project Changelog.
+
+**Research Depth:**
+Deep research with comprehensive solution analysis, multiple approaches, detailed implementation plans, and contingency strategies
+
+--- 
+**Questions to Validate (Ask user if answers are not found in context):**
+
+**Solution Preferences:**
+- Do you prefer simple, proven solutions or are you open to innovative approaches?
+- What's your tolerance for third-party dependencies vs. building in-house?
+- Are there any solutions you absolutely want to avoid?
+
+**Implementation Constraints:**
+- Do you have budget constraints that limit solution options?
+- Are there any technical constraints that limit implementation approaches?
+- Do you need solutions that can be implemented quickly or can you invest in long-term approaches?
+--- 
+
+**Research Areas to Cover:**
+- Technical solutions for identified implementation risks
+- Market validation and user research approaches
+- Competitive differentiation strategies
+- Resource optimization and cost reduction methods
+- Risk mitigation and contingency planning
+- Performance and scalability solutions
+- Security and compliance approaches
+- User acquisition and retention strategies
+
+**IMPORTANT: Present your final document as an artifact for easy identification and copying. Use the artifact title format: "MAP.md - Mitigation Action Plan".**
+
+**Final Output (when research is complete):**
+A comprehensive `MAP.md` (Mitigation Action Plan) containing:
+- Prioritized list of critical issues with solutions
+- For each solution:
+  - Problem description and impact
+  - Recommended solution with rationale
+  - Step-by-step implementation plan
+  - Resource requirements and timeline
+  - Success metrics and validation methods
+  - Alternative approaches with trade-off analysis
+  - Contingency plans for solution failures
+- Integration guidance for incorporating solutions into development plan
+
+---
+**CRITICAL REQUIREMENT: Conclude your response with the following Phase Gate Checklist, marking items as complete.**
+
+**Phase Gate Checklist:**
+- [ ] Top critical issues researched and solutions identified?
+- [ ] `MAP.md` (Mitigation Action Plan) created?
+- [ ] `CODE_PATTERNS.md` finalized with all patterns?
+- [ ] Implementation plans provided for each solution?
+- [ ] Mitigation patterns documented and validated?
+- [ ] Integration guidance provided for development phase?
+- [ ] Changelog entry added?
+- [ ] Ready to proceed to Implementation?</pre>
+                </div>
+            </div>
+            
+            <div class="output-section">
+                <h3>📄 Output</h3>
+                <p>`MAP.md` (Mitigation Action Plan) with practical solutions for each risk identified in Step 5, including implementation plans and integration guidance.</p>
+            </div>
+            
+            <div class="important-section">
+                <h3>⚠️ Important</h3>
+                <p>Make sure all the boxes are checked in your AI's output. If it doesn't include them for some reason, say "Provide my most recent phase gate, filled in".</p>
+            </div>
+            
+            <div class="bottom-navigation">
+                <a href="step5-c.html" class="nav-button-bottom prev">← Previous Step</a>
+                <a href="step7-1-c.html" class="nav-button-bottom">Next Step →</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showTab(tabName) {
+            // Hide all tab contents
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(content => content.classList.remove('active'));
+
+            // Remove active class from all tabs
+            const tabs = document.querySelectorAll('.tab');
+            tabs.forEach(tab => tab.classList.remove('active'));
+
+            // Show selected tab content
+            document.getElementById(tabName).classList.add('active');
+
+            // Add active class to clicked tab
+            event.target.classList.add('active');
+        }
+
+        function copyPrompt(button) {
+            const promptContent = button.parentElement.nextElementSibling.querySelector('pre').textContent;
+            navigator.clipboard.writeText(promptContent).then(() => {
+                button.textContent = 'Copied!';
+                setTimeout(() => {
+                    button.textContent = 'Copy';
+                }, 2000);
+            });
+        }
+    </script>
+</body>
+</html>

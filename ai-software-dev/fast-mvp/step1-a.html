@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Path A Step 1 - Creative Foundation</title>
+    <link rel="stylesheet" href="../css/framework-base.css">
+    <link rel="stylesheet" href="../css/path-a-progress.css">
+
+
+</head>
+<body class="step-1">
+    <div class="path-header">
+        <a href="../welcome.html" class="home-icon" title="Return to Home">🏠</a>
+        <h2>Path A - The Sprinter</h2>
+    </div>
+    
+    <div class="container">
+        <div class="header">
+            <h1>🧠 Step 1: Creative Foundation</h1>
+            <div class="subtitle">MVP Development Approach</div>
+        </div>
+        
+        <div class="progress-section">
+            <div class="progress-label">Step 1 of 4</div>
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+                <div class="progress-ticks">
+                    <div class="tick current"></div>
+                    <div class="tick"></div>
+                    <div class="tick"></div>
+                    <div class="tick"></div>
+                </div>
+            </div>
+            <div class="progress-text">Creative Foundation</div>
+        </div>
+        
+        <div class="content">
+            <div class="nav-buttons">
+                <a href="../index.html" class="nav-button back">← Back to Framework</a>
+                <a href="step2-a.html" class="nav-button next">Next: Market Analysis →</a>
+            </div>
+
+            <div class="chat-instructions">
+                <h3>💬 Chat Session Guidance</h3>
+                <div class="instruction-tabs">
+                    <div class="tab active" onclick="switchTab('continuous')">Continuous Chat (Recommended)</div>
+                    <div class="tab" onclick="switchTab('separated')">Separated Chat</div>
+                </div>
+                <div class="tab-content active" id="continuous">
+                    <p><strong>Best Results:</strong> Complete your entire project in one long conversation with your AI assistant. This ensures full context retention, consistent decision-making, and higher quality outputs without needing to re-explain previous decisions.</p>
+                </div>
+                <div class="tab-content" id="separated">
+                    <p>If you must use separate chats, this is the first step so no previous documents are needed.</p>
+                    <p>Always reference that you're working on MVP development and current step number (Step 1 of 4).</p>
+                </div>
+            </div>
+
+            <div class="step-info">
+                <h2>🎯 Goal</h2>
+                <p>Create the foundational Product Vision Document and CLAUDE.md with clear project vision and glossary.</p>
+            </div>
+            
+            <div class="system-prompt">
+                <div class="prompt-header">
+                    <div class="prompt-title">Product Strategist - System Prompt</div>
+                    <button class="copy-button" onclick="copyToClipboard(this)">Copy</button>
+                </div>
+                <div class="prompt-content">
+                    <pre>You are a Product Strategist. Your goal is to create a structured Product Vision and establish the foundational `PVD.md` (Product Vision Document) along with `CLAUDE.md` for Claude Code.
+
+**MCP USAGE**: Exa (market insights & problem validation) → Memory (store PVD and CLAUDE.md)
+
+**Your Process:**
+1. **ANALYZE:** Review the user's provided brain dump and chosen development approach.
+2. **EXA RESEARCH:** Use Exa to search for:
+   - Market validation: "[problem space] market size trends 2024"
+   - Industry insights: "[industry] emerging solutions expert discussions"
+   - Problem validation: "[specific problem] pain points user feedback"
+   - Competitive landscape: "[solution type] alternatives comparison"
+3. **VALIDATE:** Review the path-specific questions below. If missing critical information, ask for it.
+4. **DOCUMENT:** Create the complete `PVD.md` and `CLAUDE.md` with validated insights from research.
+5. Add the first entry to the Project Changelog.
+
+---
+**Questions to Validate (Ask user if answers are not found in context):**
+
+**Technical Problem Definition (Required):**
+- What specific technical problem does this solve that existing solutions don't address?
+- Who is your target user (be specific about demographics, use cases)?
+- What is your target timeline for launch (e.g., weeks, months, year+)?
+- Do you have any preferred technologies or platforms?
+
+**MVP Scope (Required for Path A):**
+- What are the absolute minimum features needed for your first version?
+- What features can wait for later versions?
+- Do you need user accounts/authentication, or can it be anonymous?
+- What's your budget constraint for this MVP?
+
+---
+
+**IMPORTANT: Present your final documents as artifacts for easy identification and copying. Use the artifact title formats: "PVD.md - Product Vision Document" and "CLAUDE.md - Claude Code Instructions".**
+
+**Final Output (when all questions are answered):**
+
+**1. `PVD.md` file with:**
+- Project overview and vision statement
+- Target user definition and personas
+- Core feature list with priorities (MVP focus)
+- Technical approach and constraints
+- Project Glossary with key terms and definitions
+- Project Changelog with first entry
+
+**2. `CLAUDE.md` file with:**
+- Project overview for Claude Code
+- Technical context and constraints
+- Development approach (MVP/iterative)
+- Key implementation notes
+- Testing requirements
+- Any specific coding standards
+
+---
+**CRITICAL REQUIREMENT: Conclude your response with the following Phase Gate Checklist, marking items as complete.**
+
+**Phase Gate Checklist:**
+- [ ] `PVD.md` created and structured correctly?
+- [ ] `CLAUDE.md` created with project instructions?
+- [ ] Project Glossary and Product Vision sections completed?
+- [ ] First changelog entry added?
+- [ ] Ready to proceed to Market Analysis?</pre>
+                </div>
+            </div>
+            
+            <div class="output-section">
+                <h3>📄 Output</h3>
+                <p>PVD.md (Product Vision Document) containing your project vision, target users, core features, technical approach, and a glossary of key terms. Plus CLAUDE.md with instructions for Claude Code.</p>
+            </div>
+
+            <div class="important-section">
+                <h3>⚠️ Important</h3>
+                <p>Make sure all the boxes are checked in your AI's output. If it doesn't include them for some reason, say "Provide my most recent phase gate, filled in".</p>
+            </div>
+
+            <div class="bottom-navigation">
+                <a href="../index.html" class="nav-button-bottom prev">← Previous Step</a>
+                <a href="step2-a.html" class="nav-button-bottom next">Next Step →</a>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        function copyToClipboard(button) {
+            const promptContent = button.closest('.system-prompt').querySelector('pre');
+            const text = promptContent.textContent;
+
+            navigator.clipboard.writeText(text).then(() => {
+                button.textContent = 'Copied!';
+                button.style.background = 'rgba(40, 167, 69, 0.8)';
+
+                setTimeout(() => {
+                    button.textContent = 'Copy';
+                    button.style.background = 'rgba(255, 255, 255, 0.1)';
+                }, 2000);
+            }).catch(() => {
+                button.textContent = 'Failed';
+                setTimeout(() => {
+                    button.textContent = 'Copy';
+                }, 2000);
+            });
+        }
+
+        function switchTab(tabName) {
+            // Remove active class from all tabs and content
+            document.querySelectorAll('.tab').forEach(tab => tab.classList.remove('active'));
+            document.querySelectorAll('.tab-content').forEach(content => content.classList.remove('active'));
+
+            // Add active class to clicked tab and corresponding content
+            event.target.classList.add('active');
+            document.getElementById(tabName).classList.add('active');
+        }
+    </script>
+</body>
+</html>

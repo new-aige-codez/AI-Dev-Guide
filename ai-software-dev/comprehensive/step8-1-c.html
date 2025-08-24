@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Path C Step 8.1 - Implementation with Claude Code</title>
+    <link rel="stylesheet" href="../css/framework-base.css">
+    <link rel="stylesheet" href="../css/path-c-progress.css">
+</head>
+<body class="step-8">
+    <div class="path-header">
+        <a href="../welcome.html" class="home-icon" title="Return to Home">🏠</a>
+        <h2>Path C - The Architect</h2>
+    </div>
+    
+    <div class="container">
+        <div class="header">
+            <h1>💻 Step 8.1: Implementation with Claude Code</h1>
+            <div class="subtitle">Comprehensive Enterprise Development | ⏱️ Est. 60-90 minutes</div>
+        </div>
+        
+        <div class="progress-section">
+            <div class="progress-label">Step 8.1 of 8</div>
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+                <div class="progress-ticks">
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick current"></div>
+                </div>
+            </div>
+            <div class="progress-text">Implementation with Claude Code</div>
+        </div>
+        
+        <div class="content">
+            <div class="nav-buttons">
+                <a href="step7-3-c.html" class="nav-button back">← Previous Step</a>
+                <a href="step8-2-c.html" class="nav-button next">Next: QA & Deployment →</a>
+            </div>
+
+            <div class="mcp-tools-section" style="background: #f5f5f5; border: 2px solid #666; border-radius: 10px; padding: 20px; margin: 20px 0;">
+                <h2>🛠️ MCP Tools Setup</h2>
+                <p>These MCP tools enhance Claude Code's capabilities. Install the ones relevant to your project:</p>
+                
+                <h3>1. Serena (Codebase Intelligence)</h3>
+                <div style="background: #1e1e1e; color: #f0f0f0; padding: 15px; border-radius: 5px; font-family: monospace; margin: 10px 0;">
+                    # Install Serena per-project<br>
+                    npx @serena-tools/serena install claude-code
+                </div>
+
+                <h3>2. REF (Smart Documentation)</h3>
+                <div style="background: #1e1e1e; color: #f0f0f0; padding: 15px; border-radius: 5px; font-family: monospace; margin: 10px 0;">
+                    # Get API key from ref.tools first, then:<br>
+                    claude mcp add-json ref '{"command":"npx","args":["ref-tools-mcp@latest"],"env":{"REF_API_KEY":"your_api_key_here"}}'
+                </div>
+
+                <h3>3. Linear (Project Management) - Already Installed</h3>
+                <p style="color: #28a745;">✓ You already installed this in Step 7.2</p>
+
+                <h3>4. Exa.ai (Advanced Search & Research)</h3>
+                <div style="background: #1e1e1e; color: #f0f0f0; padding: 15px; border-radius: 5px; font-family: monospace; margin: 10px 0;">
+                    # Configure Exa.ai MCP for troubleshooting and pattern discovery<br>
+                    # web_search_exa: Quick implementation pattern searches<br>
+                    # crawling: Analyze documentation sites<br>
+                    # deep_researcher_start: Complex troubleshooting<br>
+                    # Get API key from exa.ai first, then configure in Claude Desktop
+                </div>
+
+                <h3>5. Playwright (Browser Automation) - For UI-Heavy Projects</h3>
+                <div style="background: #1e1e1e; color: #f0f0f0; padding: 15px; border-radius: 5px; font-family: monospace; margin: 10px 0;">
+                    claude mcp add-json playwright '{"command":"npx","args":["-y","@modelcontextprotocol/server-puppeteer"]}'
+                </div>
+            </div>
+
+            <div class="pre-implementation-checklist" style="background: #e8f5e9; border: 2px solid #4caf50; border-radius: 10px; padding: 20px; margin: 20px 0;">
+                <h3>✅ Pre-Implementation Checklist</h3>
+                <p><strong>Before starting implementation, verify you have:</strong></p>
+                <h4>Documents Ready:</h4>
+                <ul style="list-style-type: none;">
+                    <li>☐ <strong>CLAUDE_CODE_MASTER.md</strong> saved in project folder</li>
+                    <li>☐ <strong>CLAUDE.md</strong> saved in project root</li>
+                    <li>☐ <strong>CODE_PATTERNS.md</strong> with pre-researched implementations</li>
+                    <li>☐ <strong>Linear Project URL</strong> from Step 7.2</li>
+                </ul>
+                
+                <h4>Environment Setup:</h4>
+                <ul style="list-style-type: none;">
+                    <li>☐ Project folder created and opened in terminal</li>
+                    <li>☐ Git initialized (git init)</li>
+                    <li>☐ Node.js/Python/required runtime installed</li>
+                    <li>☐ Claude Code opened (type 'claude' in terminal)</li>
+                </ul>
+                
+                <h4>MCP Tools (install only what you need):</h4>
+                <ul style="list-style-type: none;">
+                    <li>☐ <strong>Serena</strong> - For code analysis (recommended)</li>
+                    <li>☐ <strong>REF</strong> - If using external libraries</li>
+                    <li>☐ <strong>Linear</strong> - Already installed ✓</li>
+                    <li>☐ <strong>Playwright</strong> - Only if building UI with testing</li>
+                </ul>
+                
+                <h4>Ready to Start:</h4>
+                <ul style="list-style-type: none;">
+                    <li>☐ Reviewed TICKET_001 in CLAUDE_CODE_MASTER.md</li>
+                    <li>☐ Allocated 60-90 minutes of uninterrupted time</li>
+                    <li>☐ Ready to monitor progress and intervene if needed</li>
+                </ul>
+            </div>
+
+            <div class="step-info">
+                <h2>🎯 Goal</h2>
+                <p>Execute the implementation plan with Claude Code using MCP tools and professional development practices.</p>
+            </div>
+            
+            <div class="system-prompt">
+                <div class="prompt-header">
+                    <div class="prompt-title">Implementation with Claude Code - System Prompt</div>
+                    <button class="copy-button" onclick="copyPrompt(this)">Copy</button>
+                </div>
+                <div class="prompt-content">
+                    <pre>SETUP:
+
+Save documents to project folder
+Ensure MCPs installed: Linear, REF, Serena, Playwright (if UI-heavy)
+Install Serena: npx @serena-tools/serena install claude-code
+Open terminal: claude
+
+PASTE TO CLAUDE CODE:
+
+I have a complete implementation blueprint in CLAUDE_CODE_MASTER.md with context in claude.md.
+
+I have a CODE_PATTERNS.md file with pre-researched implementation patterns for complex features. Please reference this for non-trivial implementations, especially those marked "high complexity" in the tickets.
+
+To view available patterns: `cat CODE_PATTERNS.md | grep "complexity: high" -B1 -A1`
+
+Project tracked in Linear: [URL from Step 7.2]
+
+AVAILABLE MCP TOOLS:
+
+Serena: Codebase intelligence and analysis
+REF: Smart documentation lookup
+Linear: Project management and tracking
+Exa.ai: Advanced search for implementation patterns and troubleshooting
+Playwright: Browser automation (if UI testing needed)
+
+EXECUTION REQUIREMENTS:
+
+Follow EXECUTION_PLAN tickets in EXACT order - no deviations
+Check CODE_PATTERNS.md for high-complexity features before implementing
+Complete each ticket FULLY before proceeding to next
+Run verification tests after each ticket - must pass 100%
+Use Serena MCP to analyze code structure and dependencies
+Use Exa.ai web_search_exa when stuck on implementation patterns not in CODE_PATTERNS.md
+Use Exa.ai deep_researcher_start for complex troubleshooting
+Update Linear status after each completed ticket
+Use parallel tool calls for independent operations (file creation, testing, git)
+Think hard when debugging complex issues
+Use Exa.ai tools to find solutions for errors and implementation patterns
+STOP immediately if any verification fails - report the issue
+
+COMMIT FORMAT: "Complete TICKET_XXX: [brief description]"
+
+Start with TICKET_001. Use Serena to analyze project structure, then report completion status before proceeding to TICKET_002.
+
+
+MONITORING DURING IMPLEMENTATION:
+Press Escape to interrupt if going wrong direction
+Use Linear MCP to track progress and update ticket statuses
+Use Serena MCP for codebase analysis when debugging
+Use /clear between phases to maintain focus</pre>
+                </div>
+            </div>
+            
+            <div class="output-section">
+                <h3>📄 Output</h3>
+                <p>Working application code implemented according to your comprehensive plan, with professional structure and quality.</p>
+            </div>
+            
+            <div class="important-section">
+                <h3>💡 Implementation Tips</h3>
+                <ul>
+                    <li><strong>Monitor Progress:</strong> Check Linear periodically to see ticket completion</li>
+                    <li><strong>Interrupt if Needed:</strong> Press Escape if Claude Code goes off track</li>
+                    <li><strong>Use /clear:</strong> Between major phases to keep the session focused</li>
+                    <li><strong>Verify Each Step:</strong> Ensure tests pass before moving to next ticket</li>
+                    <li><strong>Git Commits:</strong> Each ticket should have its own commit</li>
+                </ul>
+                <p style="margin-top: 15px;"><strong>⚠️ Important:</strong> Claude Code will work methodically through each ticket. This systematic approach ensures quality and allows you to track progress effectively.</p>
+            </div>
+            
+            <div class="bottom-navigation">
+                <a href="step7-3-c.html" class="nav-button-bottom prev">← Previous Step</a>
+                <a href="step8-2-c.html" class="nav-button-bottom">Next Step →</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showTab(tabName) {
+            // Hide all tab contents
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(content => content.classList.remove('active'));
+
+            // Remove active class from all tabs
+            const tabs = document.querySelectorAll('.tab');
+            tabs.forEach(tab => tab.classList.remove('active'));
+
+            // Show selected tab content
+            document.getElementById(tabName).classList.add('active');
+
+            // Add active class to clicked tab
+            event.target.classList.add('active');
+        }
+
+        function copyPrompt(button) {
+            const promptContent = button.parentElement.nextElementSibling.querySelector('pre').textContent;
+            navigator.clipboard.writeText(promptContent).then(() => {
+                button.textContent = 'Copied!';
+                setTimeout(() => {
+                    button.textContent = 'Copy';
+                }, 2000);
+            });
+        }
+    </script>
+</body>
+</html>

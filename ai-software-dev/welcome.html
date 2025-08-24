@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Consulting Framework - Welcome</title>
+    <link rel="stylesheet" href="css/framework-base.css">
+    <style>
+        /* Path-specific border colors for info boxes */
+        .step-info.path-a {
+            border-left-color: #FDB813;
+            background: #FFFEF5;
+        }
+        
+        .step-info.path-b {
+            border-left-color: #007BFF;
+            background: #F0F8FF;
+        }
+        
+        .step-info.path-c {
+            border-left-color: #28a745;
+            background: #F0FFF4;
+        }
+        
+        /* Three-column layout for paths */
+        .paths-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        /* Hero CTA button */
+        .hero-cta {
+            text-align: center;
+            margin: 40px 0;
+        }
+        
+        .hero-button {
+            display: inline-block;
+            padding: 20px 50px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 1.4em;
+            font-weight: bold;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+        }
+        
+        .hero-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(102, 126, 234, 0.5);
+        }
+        
+        /* Two-column layout for features */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 20px 0;
+        }
+        
+        .feature-item {
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 8px;
+        }
+        
+        .feature-item strong {
+            color: #007BFF;
+            display: block;
+            margin-bottom: 5px;
+        }
+        
+        /* Responsive adjustments */
+        @media (max-width: 968px) {
+            .paths-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        /* Time investment styling */
+        .time-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin: 15px 0;
+        }
+        
+        .time-item {
+            text-align: center;
+            padding: 15px;
+            background: white;
+            border-radius: 8px;
+            border: 2px solid #ffc107;
+        }
+        
+        .time-item strong {
+            display: block;
+            color: #333;
+            margin-bottom: 5px;
+        }
+        
+        @media (max-width: 768px) {
+            .time-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        /* Icon styling */
+        .path-icon {
+            font-size: 2.5em;
+            margin-bottom: 15px;
+            display: block;
+        }
+        
+        /* List improvements */
+        ol.steps-list {
+            counter-reset: step-counter;
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        ol.steps-list li {
+            counter-increment: step-counter;
+            padding-left: 40px;
+            position: relative;
+            margin-bottom: 12px;
+        }
+        
+        ol.steps-list li::before {
+            content: counter(step-counter);
+            position: absolute;
+            left: 0;
+            top: 0;
+            background: #007BFF;
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🤖 AI Consulting Framework</h1>
+            <div class="subtitle">Your Structured Guide to AI-Powered Software Development</div>
+        </div>
+        
+        <div class="content">
+            <!-- What This System Does -->
+            <div class="step-info">
+                <h2>📋 What This System Does</h2>
+                <p>This framework provides step-by-step guidance for planning and developing software projects using AI tools like Claude, ChatGPT, or other LLMs. Each path offers professionally crafted prompts, instructions, and phase gates to ensure successful project outcomes.</p>
+                <p style="margin-top: 15px;"><a href="start-here.html" style="color: #007BFF; text-decoration: none; font-weight: 500;">Learn more about the benefits →</a></p>
+            </div>
+            
+            <!-- How It Works -->
+            <div class="step-info">
+                <h2>⚙️ How It Works</h2>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <strong>Interactive Guidance</strong>
+                        Each step provides specific prompts to use with your AI assistant
+                    </div>
+                    <div class="feature-item">
+                        <strong>Progressive Development</strong>
+                        Build your project systematically from concept to deployment
+                    </div>
+                    <div class="feature-item">
+                        <strong>Best Practices Built-In</strong>
+                        Incorporates security, testing, and documentation at the right stages
+                    </div>
+                    <div class="feature-item">
+                        <strong>Flexible Pacing</strong>
+                        Work at your own speed, saving progress between sessions
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Time Investment -->
+            <div class="important-section">
+                <h2>⏱️ Time Investment</h2>
+                <div class="time-grid">
+                    <div class="time-item">
+                        <strong>Path A (Fast Track)</strong>
+                        2-4 hours total
+                    </div>
+                    <div class="time-item">
+                        <strong>Path B (Balanced)</strong>
+                        4-8 hours total
+                    </div>
+                    <div class="time-item">
+                        <strong>Path C (Comprehensive)</strong>
+                        8-16 hours total
+                    </div>
+                </div>
+                <p style="text-align: center; margin-top: 10px; font-style: italic;">
+                    Note: Times vary based on project complexity and AI interaction speed
+                </p>
+            </div>
+            
+            <!-- Development Paths -->
+            <h2 style="text-align: center; margin: 40px 0 20px 0; color: #333;">Choose Your Development Path</h2>
+            
+            <div class="paths-grid">
+                <!-- Path A -->
+                <div class="step-info path-a">
+                    <span class="path-icon">🏃</span>
+                    <h3>Path A: Fast MVP</h3>
+                    <p><strong>4 Steps Total</strong></p>
+                    <p><strong>Best For:</strong> Prototypes, hackathons, proof-of-concepts</p>
+                    <ul style="margin: 15px 0;">
+                        <li>Step 1: Problem Definition & Core Features</li>
+                        <li>Step 2: Technical Stack & Architecture</li>
+                        <li>Step 3: Implementation & Testing</li>
+                        <li>Step 4: Deployment & Documentation</li>
+                    </ul>
+                    <p><strong>Outcome:</strong> Working MVP with essential features ready for user feedback</p>
+                </div>
+                
+                <!-- Path B -->
+                <div class="step-info path-b">
+                    <span class="path-icon">🎯</span>
+                    <h3>Path B: Balanced Approach</h3>
+                    <p><strong>6 Steps Total</strong></p>
+                    <p><strong>Best For:</strong> Small to medium projects, startups, team projects</p>
+                    <ul style="margin: 15px 0;">
+                        <li>Steps 1-2: Problem Analysis & Market Research</li>
+                        <li>Steps 3-4: Design & Technical Planning</li>
+                        <li>Steps 5-6: Development, Testing & Deployment</li>
+                    </ul>
+                    <p><strong>Outcome:</strong> Production-ready application with proper architecture and testing</p>
+                </div>
+                
+                <!-- Path C -->
+                <div class="step-info path-c">
+                    <span class="path-icon">🏗️</span>
+                    <h3>Path C: Enterprise Ready</h3>
+                    <p><strong>8 Steps Total</strong></p>
+                    <p><strong>Best For:</strong> Complex systems, regulated industries, long-term projects</p>
+                    <ul style="margin: 15px 0;">
+                        <li>Steps 1-2: Deep Problem Analysis & Stakeholder Mapping</li>
+                        <li>Steps 3-4: Comprehensive Design & Architecture</li>
+                        <li>Steps 5-6: Security, Compliance & Implementation</li>
+                        <li>Steps 7-8: Testing, Deployment & Maintenance Planning</li>
+                    </ul>
+                    <p><strong>Outcome:</strong> Scalable, secure system with full documentation and maintenance strategy</p>
+                </div>
+            </div>
+            
+            <!-- What to Expect -->
+            <div class="step-info">
+                <h2>🎯 What to Expect</h2>
+                <ul>
+                    <li><strong>Structured Prompts:</strong> Each step provides exact prompts to paste into your AI assistant</li>
+                    <li><strong>Phase Gates:</strong> Clear checkpoints ensure quality before proceeding</li>
+                    <li><strong>Tabbed Instructions:</strong> Multiple interaction formats for different AI tools</li>
+                    <li><strong>Progress Tracking:</strong> Visual progress bar shows your advancement</li>
+                    <li><strong>Iterative Refinement:</strong> Built-in review cycles improve output quality</li>
+                </ul>
+            </div>
+            
+            <!-- Getting Started -->
+            <div class="step-info">
+                <h2>🚀 Getting Started</h2>
+                <ol class="steps-list">
+                    <li>Choose your path based on project needs and timeline</li>
+                    <li>Have your AI assistant ready in another window/tab</li>
+                    <li>Follow the prompts step-by-step</li>
+                    <li>Save outputs from each step for reference</li>
+                    <li>Use phase gate checklists to verify completion before advancing</li>
+                </ol>
+            </div>
+            
+            <!-- Success Tips -->
+            <div class="output-section">
+                <h2>✅ Success Tips</h2>
+                <ul>
+                    <li>Complete each step fully before moving forward</li>
+                    <li>Save all AI responses for later reference</li>
+                    <li>Use the phase gate checklists to ensure quality</li>
+                    <li>Don't skip steps - each builds on the previous</li>
+                    <li>Adjust prompts to your specific domain when needed</li>
+                </ul>
+            </div>
+            
+            <!-- Call to Action -->
+            <div class="hero-cta">
+                <a href="index.html" class="hero-button">Choose Your Path →</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

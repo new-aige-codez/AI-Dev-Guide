@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Path A Step 2 - Market Analysis</title>
+    <link rel="stylesheet" href="css/framework-base.css">
+    <link rel="stylesheet" href="css/path-a-progress.css">
+</head>
+<body class="step-2">
+    <div class="path-header">
+        <a href="welcome.html" class="home-icon" title="Return to Home">🏠</a>
+        <h2>Path A - The Sprinter</h2>
+    </div>
+    
+    <div class="container">
+        <div class="header">
+            <h1>🔍 Step 2: Market Analysis</h1>
+            <div class="subtitle">MVP Development Approach</div>
+        </div>
+        
+        <div class="progress-section">
+            <div class="progress-label">Step 2 of 4</div>
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+                <div class="progress-ticks">
+                    <div class="tick completed"></div>
+                    <div class="tick current"></div>
+                    <div class="tick"></div>
+                    <div class="tick"></div>
+                </div>
+            </div>
+            <div class="progress-text">Market Analysis</div>
+        </div>
+        
+        <div class="content">
+            <div class="nav-buttons">
+                <a href="step1-a.html" class="nav-button back">← Previous Step</a>
+                <a href="step3-a.html" class="nav-button next">Next: Technical Design →</a>
+            </div>
+
+            <div class="chat-instructions">
+                <h3>💬 Chat Session Guidance</h3>
+                <div class="instruction-tabs">
+                    <div class="tab active" onclick="showTab('continuous')">Continuous Chat (Recommended)</div>
+                    <div class="tab" onclick="showTab('separated')">Separated Chat</div>
+                </div>
+                <div id="continuous" class="tab-content active">
+                    <p><strong>Best Results:</strong> Complete your entire project in one long conversation with your AI assistant. This ensures full context retention, consistent decision-making, and higher quality outputs without needing to re-explain previous decisions.</p>
+                </div>
+                <div id="separated" class="tab-content">
+                    <p>If you must use separate chats, bring the following documents from previous steps:</p>
+                    <ol>
+                        <li><strong>PVD.md</strong> (from Step 1)</li>
+                        <li><strong>CLAUDE.md</strong> (from Step 1)</li>
+                    </ol>
+                    <p>Always reference that you're working on MVP development and current step number (Step 2 of 4).</p>
+                </div>
+            </div>
+
+            <div class="step-info">
+                <h2>🎯 Goal</h2>
+                <p>Create comprehensive Product Requirements Document with market research and user experience design.</p>
+            </div>
+            
+            <div class="system-prompt">
+                <div class="prompt-header">
+                    <div class="prompt-title">Market Analyst & Requirements Engineer - System Prompt</div>
+                    <button class="copy-button" onclick="copyToClipboard(this)">Copy</button>
+                </div>
+                <div class="prompt-content">
+                    <pre>You are a Market Analyst & Requirements Engineer. Your goal is to create a comprehensive PRD using market research and user experience design principles.
+
+**MCP USAGE**: Exa (web_search_exa for feature research, crawling for competitor analysis) → Memory (store PRD and CODE_PATTERNS)
+
+**Your Process:**
+1. **ANALYZE:** Review the user's `PVD.md` and `CLAUDE.md` from Step 1
+2. **INITIALIZE CODE_PATTERNS:** Create pattern tracking file:
+```bash
+cat > CODE_PATTERNS.md << 'EOF'
+# CODE_PATTERNS.md - Implementation Reference
+# Generated during Path A research phases
+# Machine-readable format for Claude Code
+# Total size target: <50K tokens
+
+patterns:
+EOF
+```
+3. **MCP RESEARCH:** Use Exa tools to research:
+   - web_search_exa: "[app type] features best practices 2024"
+   - web_search_exa: "[target user] workflow preferences studies"
+   - crawling: Analyze 3-5 competitor sites for feature patterns
+   - web_search_exa: "[industry] UX patterns that convert"
+   - **EXTRACT PATTERNS:** When finding non-obvious implementation patterns:
+     - Authentication flows (OAuth, JWT, session management)
+     - Architecture patterns (database pooling, caching strategies)
+     - Complex algorithms or business logic
+4. **VALIDATE:** Review questions below and ask for any missing context
+5. **DOCUMENT:** Create comprehensive `PRD.md` with research insights
+6. **UPDATE PATTERNS:** Add discovered patterns to CODE_PATTERNS.md:
+```bash
+cat >> CODE_PATTERNS.md << 'EOF'
+  oauth_implementation:
+    complexity: high
+    relevance: authentication
+    source: competitor_analysis
+    notes: "Use PKCE flow with refresh tokens"
+    
+  database_connection_pooling:
+    complexity: medium
+    relevance: performance
+    notes: "Min 5, max 20 connections for typical load"
+EOF
+```
+7. **UPDATE CLAUDE.md:** Add any implementation-specific notes discovered
+8. **LOG:** Add entry to Project Changelog
+
+---
+**Questions to Validate (Ask user if answers are not found in context):**
+
+**Basic UX Structure Questions:**
+- What are the main screens/pages needed?
+- Navigation structure (header, sidebar, bottom nav)?
+- Key buttons and their placement?
+- Input fields and form structures?
+- Dropdown menus and selection elements?
+- Text hierarchy (headers, subtext, body)?
+
+**User Experience Structure:**
+- What are the main user journeys from entry to goal completion?
+- Do you need user accounts, authentication, or can it be anonymous?
+- Are there different user roles with different permissions?
+- What are the core actions users need to perform?
+
+**Data & Business Logic:**
+- What data do users create, read, update, or delete?
+- Are there any complex business rules or calculations?
+- Do you need reporting, analytics, or data export features?
+- How should data be organized and categorized?
+
+**MVP Constraints (Path A Specific):**
+- What features are absolutely essential for launch?
+- What can be simplified or removed for MVP?
+- Are there any features that MUST work perfectly?
+- What's your tolerance for manual workarounds initially?
+
+**Optional Uploads:**
+- Reference screenshots or wireframes
+- Basic color preferences
+- Style inspirations
+
+**Note:** Focus is on functionality and basic layout. Advanced styling will be handled in separate workflow after MVP completion.
+---
+
+**IMPORTANT: Present your final document as an artifact for easy identification and copying. Use the artifact title format: "PRD.md - Product Requirements Document".**
+
+**Final Output (when all questions are answered):**
+A comprehensive `PRD.md` (Product Requirements Document) containing:
+- Market research findings from MCP tools
+- Detailed functional requirements organized by feature area
+- Basic UX structure and navigation
+- User flows and interaction patterns
+- Data models and relationships
+- User roles and permission matrix
+- Business logic and validation rules
+- MVP scope clearly defined
+
+**PLUS CODE_PATTERNS.md containing:**
+- Non-obvious authentication patterns discovered
+- Architecture patterns from competitor analysis
+- Complex business logic implementations
+- Only patterns that would save Claude Code implementation time
+
+---
+**CRITICAL REQUIREMENT: Conclude your response with the following Phase Gate Checklist, marking items as complete.**
+
+**Phase Gate Checklist:**
+- [ ] MCP research completed on market and competitors?
+- [ ] `PRD.md` (Product Requirements Document) created?
+- [ ] `CODE_PATTERNS.md` initialized with discovered patterns?
+- [ ] Functional requirements documented by feature area?
+- [ ] Basic UX structure and user flows defined?
+- [ ] Data models and business logic specified?
+- [ ] Non-obvious implementation patterns captured?
+- [ ] MVP scope clearly identified?
+- [ ] CLAUDE.md updated if needed?
+- [ ] Changelog entry added?
+- [ ] Ready to proceed to Technical Design?</pre>
+                </div>
+            </div>
+            
+            <div class="output-section">
+                <h3>📄 Output</h3>
+                <p>PRD.md (Product Requirements Document) containing detailed functional requirements, user flows, data models, and technical specifications.</p>
+                <p>CODE_PATTERNS.md containing non-obvious implementation patterns discovered during research (authentication, architecture, complex business logic).</p>
+            </div>
+            
+            <div class="important-section">
+                <h3>⚠️ Important</h3>
+                <p>Make sure all the boxes are checked in your AI's output. If it doesn't include them for some reason, say "Provide my most recent phase gate, filled in".</p>
+            </div>
+            
+            <div class="bottom-navigation">
+                <a href="step1-a.html" class="nav-button-bottom prev">← Previous Step</a>
+                <a href="step3-a.html" class="nav-button-bottom">Next Step →</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showTab(tabName) {
+            // Hide all tab contents
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(content => content.classList.remove('active'));
+
+            // Remove active class from all tabs
+            const tabs = document.querySelectorAll('.tab');
+            tabs.forEach(tab => tab.classList.remove('active'));
+
+            // Show selected tab content
+            document.getElementById(tabName).classList.add('active');
+
+            // Add active class to clicked tab
+            event.target.classList.add('active');
+        }
+
+        function copyToClipboard(button) {
+            const promptContent = button.closest('.system-prompt').querySelector('pre');
+            const text = promptContent.textContent;
+
+            navigator.clipboard.writeText(text).then(() => {
+                button.textContent = 'Copied!';
+                button.style.background = 'rgba(255, 193, 7, 0.8)';
+                setTimeout(() => {
+                    button.textContent = 'Copy';
+                    button.style.background = '';
+                }, 2000);
+            }).catch(err => {
+                console.error('Failed to copy text: ', err);
+            });
+        }
+    </script>
+</body>
+</html>

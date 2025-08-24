@@ -1,0 +1,20 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "C:\\Users\\User\\Desktop\\Claude Code Dev\\logs\\.6e26a8a13ba53a7c9aa663f7432c6f09bc6001d7-audit.json",
+    "files": [
+        {
+            "date": 1755802198385,
+            "name": "C:\\Users\\User\\Desktop\\Claude Code Dev\\logs\\mcp-puppeteer-2025-08-21.log",
+            "hash": "40409fa4355e96a2ee3947ededeb628e8484ada3426a6a5a698d92d6b3690835"
+        },
+        {
+            "date": 1756063217586,
+            "name": "C:\\Users\\User\\Desktop\\Claude Code Dev\\logs\\mcp-puppeteer-2025-08-24.log",
+            "hash": "75c389068a5f7dc857d76cc19262a9f8e05e8ef3a73c8bbb72969d929222c88a"
+        }
+    ],
+    "hashType": "sha256"
+}

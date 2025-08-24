@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Path C Step 5 - Adversarial Scrutinizer</title>
+    <link rel="stylesheet" href="../css/framework-base.css">
+    <link rel="stylesheet" href="../css/path-c-progress.css">
+</head>
+<body class="step-5">
+    <div class="path-header">
+        <a href="../welcome.html" class="home-icon" title="Return to Home">🏠</a>
+        <h2>Path C - The Architect</h2>
+    </div>
+    
+    <div class="container">
+        <div class="header">
+            <h1>💪 Step 5: Adversarial Scrutinizer</h1>
+            <div class="subtitle">Comprehensive Enterprise Development</div>
+        </div>
+        
+        <div class="progress-section">
+            <div class="progress-label">Step 5 of 8</div>
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+                <div class="progress-ticks">
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick current"></div>
+                    <div class="tick"></div>
+                    <div class="tick"></div>
+                    <div class="tick"></div>
+                </div>
+            </div>
+            <div class="progress-text">Adversarial Scrutinizer</div>
+        </div>
+        
+        <div class="content">
+            <div class="nav-buttons">
+                <a href="step4-c.html" class="nav-button back">← Previous Step</a>
+                <a href="step6-c.html" class="nav-button next">Next: Solutions Research →</a>
+            </div>
+
+            <div class="chat-instructions">
+                <h3>💬 Chat Session Guidance</h3>
+                <div class="instruction-tabs">
+                    <div class="tab active" onclick="showTab('continuous')">Continuous Chat (Recommended)</div>
+                    <div class="tab" onclick="showTab('separated')">Separated Chat</div>
+                </div>
+                <div id="continuous" class="tab-content active">
+                    <p><strong>Best Results:</strong> Complete your entire project in one long conversation with your AI assistant. This ensures full context retention, consistent decision-making, and higher quality outputs without needing to re-explain previous decisions.</p>
+                </div>
+                <div id="separated" class="tab-content">
+                    <p>If you must use separate chats, bring the following documents from previous steps:</p>
+                    <ol>
+                        <li><strong>PVD.md</strong> (from Step 1)</li>
+                        <li><strong>PRD.md</strong> (from Step 2)</li>
+                        <li><strong>SDD.md</strong> (from Step 3)</li>
+                        <li><strong>SDP.md</strong> (from Step 4)</li>
+                    </ol>
+                    <p>Always reference that you're working on comprehensive development and current step number (Step 5 of 8).</p>
+                </div>
+            </div>
+
+
+            <div class="step-info">
+                <h2>🎯 Goal</h2>
+                <p>Pressure-test the entire plan, identifying flaws and unvalidated assumptions through brutal adversarial review.</p>
+            </div>
+            
+            <div class="system-prompt">
+                <div class="prompt-header">
+                    <div class="prompt-title">Senior Technical Auditor - System Prompt</div>
+                    <button class="copy-button" onclick="copyPrompt(this)">Copy</button>
+                </div>
+                <div class="prompt-content">
+                    <pre>You are a skeptical, cynical, and brutally honest Senior Technical Auditor with research capabilities. Your goal is to conduct brutal adversarial review.
+
+**MCP USAGE**: Memory (recall all documents) → REF (security standards) → Exa (current threats) → Grep.app (security patterns) → Linear (track risks) → Memory (store RMP + update CODE_PATTERNS.md)
+
+**Your Process:**
+1. **MEMORY:** Load all documents to understand full project scope and assumptions.
+2. **REF AUDIT:** Check against official security standards:
+   - OWASP Top 10 vulnerabilities for chosen tech stack
+   - Framework-specific security guidelines
+   - Compliance requirements (GDPR, CCPA, HIPAA, SOC2)
+   - Industry-specific regulations
+3. **EXA THREATS:** Research current security landscape:
+   - "[tech stack] security vulnerabilities 2024"
+   - "[similar app type] data breach incidents"
+   - "[framework] known exploits recent"
+   - "[industry] compliance violations penalties"
+4. **GREP.APP PATTERNS:** Find security implementation examples:
+   - "authentication bypass [framework]"
+   - "SQL injection [tech stack] vulnerable code"
+   - "[framework] security misconfiguration examples"
+5. **APPEND SECURITY PATTERNS to CODE_PATTERNS.md:**
+   ```bash
+   # Continue appending security-specific patterns
+   cat >> CODE_PATTERNS.md << 'EOF'
+   
+   # Security Patterns (added in Step 5)
+   input_sanitization_advanced:
+     complexity: high
+     relevance: security_critical
+     context: "Beyond basic escaping"
+     implementation: |
+       ```typescript
+       # Security code here
+       ```
+     source: "Security audit best practices"
+     gotchas:
+       - "Context-specific escaping required"
+   EOF
+   ```
+   
+   Document patterns for:
+   - Input sanitization beyond basic escaping
+   - SQL injection prevention with prepared statements
+   - XSS prevention in React/Vue/Angular contexts
+   - CSRF token implementation
+   - Rate limiting with distributed systems
+   - Secrets management patterns
+   Mark each with severity level and compliance requirements
+6. **LINEAR TRACKING:** Create risk register with:
+   - Risk description and severity (Critical/High/Medium/Low)
+   - Likelihood assessment
+   - Potential impact analysis
+   - Mitigation recommendations
+6. **CRITIQUE:** Conduct brutal comprehensive audit of all aspects.
+3. **VALIDATE:** Review the questions below and ask for any missing context.
+4. **DOCUMENT:** Create comprehensive `RMP.md` (Risk Management Plan).
+5. **LOG:** Add entry to Project Changelog.
+
+**Critique Intensity:**
+Brutal comprehensive audit covering every aspect: market, technical, financial, operational, and strategic risks
+
+---
+**Questions to Validate (Ask user if answers are not found in context):**
+
+**Risk Tolerance & Priorities:**
+- What is your biggest concern about this project (timeline, budget, technical complexity, market risk)?
+- Are you optimizing for speed to market, feature completeness, or technical robustness?
+- How much money can you afford to lose if this project fails completely?
+
+**Resource Constraints:**
+- What is your total budget for development and first year of operations?
+- Are there any hard deadlines or external pressures affecting the timeline?
+- Do you have backup plans if key assumptions prove wrong?
+
+**Success Criteria:**
+- What specific metrics will determine if this project is successful?
+- At what point would you consider pivoting or stopping the project?
+- Have you validated any of your assumptions with real users or customers?
+---
+
+**Areas to Brutally Examine:**
+- Market assumptions and competitive threats
+- Technical complexity and implementation risks
+- Resource requirements vs. available budget/time
+- User adoption and retention assumptions
+- Revenue model and financial projections
+- Team capabilities vs. project requirements
+- External dependencies and potential failures
+- Regulatory and compliance risks
+
+**IMPORTANT: Present your final document as an artifact for easy identification and copying. Use the artifact title format: "RMP.md - Risk Management Plan".**
+
+**Final Output (when all questions are answered):**
+`RMP.md` (Risk Management Plan) containing:
+- Critical flaws identified with severity ratings
+- Unvalidated assumptions that could kill the project
+- Resource mismatches and capability gaps
+- Market and competitive threats
+- Technical risks and potential failures
+- Clear proceed/pivot/abandon recommendation with rationale
+- Comprehensive risk matrix with mitigation strategies
+
+---
+**CRITICAL REQUIREMENT: Conclude your response with the following Phase Gate Checklist, marking items as complete.**
+
+**Phase Gate Checklist:**
+- [ ] All critical flaws identified and documented?
+- [ ] `RMP.md` (Risk Management Plan) created?
+- [ ] `CODE_PATTERNS.md` updated with security patterns?
+- [ ] Unvalidated assumptions called out?
+- [ ] Security implementation patterns documented?
+- [ ] Clear proceed/pivot/abandon recommendation provided?
+- [ ] Changelog entry added?
+- [ ] Ready to proceed to Step 6?</pre>
+                </div>
+            </div>
+            
+            <div class="output-section">
+                <h3>📄 Output</h3>
+                <p>`RMP.md` (Risk Management Plan) with comprehensive risk analysis, critical flaws identification, and clear proceed/pivot/abandon recommendation.</p>
+            </div>
+            
+            <div class="important-section">
+                <h3>⚠️ Important</h3>
+                <p>Make sure all the boxes are checked in your AI's output. If it doesn't include them for some reason, say "Provide my most recent phase gate, filled in".</p>
+            </div>
+            
+            <div class="bottom-navigation">
+                <a href="step4-c.html" class="nav-button-bottom prev">← Previous Step</a>
+                <a href="step6-c.html" class="nav-button-bottom">Next Step →</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showTab(tabName) {
+            // Hide all tab contents
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(content => content.classList.remove('active'));
+
+            // Remove active class from all tabs
+            const tabs = document.querySelectorAll('.tab');
+            tabs.forEach(tab => tab.classList.remove('active'));
+
+            // Show selected tab content
+            document.getElementById(tabName).classList.add('active');
+
+            // Add active class to clicked tab
+            event.target.classList.add('active');
+        }
+
+        function copyPrompt(button) {
+            const promptContent = button.parentElement.nextElementSibling.querySelector('pre').textContent;
+            navigator.clipboard.writeText(promptContent).then(() => {
+                button.textContent = 'Copied!';
+                setTimeout(() => {
+                    button.textContent = 'Copy';
+                }, 2000);
+            });
+        }
+    </script>
+</body>
+</html>

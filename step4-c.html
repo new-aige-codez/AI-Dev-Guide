@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Path C Step 4 - Development Roadmap</title>
+    <link rel="stylesheet" href="css/framework-base.css">
+    <link rel="stylesheet" href="css/path-c-progress.css">
+</head>
+<body class="step-4">
+    <div class="path-header">
+        <a href="welcome.html" class="home-icon" title="Return to Home">🏠</a>
+        <h2>Path C - The Architect</h2>
+    </div>
+    
+    <div class="container">
+        <div class="header">
+            <h1>🗺️ Step 4: Development Roadmap</h1>
+            <div class="subtitle">Comprehensive Enterprise Development</div>
+        </div>
+        
+        <div class="progress-section">
+            <div class="progress-label">Step 4 of 8</div>
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+                <div class="progress-ticks">
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick current"></div>
+                    <div class="tick"></div>
+                    <div class="tick"></div>
+                    <div class="tick"></div>
+                    <div class="tick"></div>
+                </div>
+            </div>
+            <div class="progress-text">Development Roadmap</div>
+        </div>
+        
+        <div class="content">
+            <div class="nav-buttons">
+                <a href="step3-c.html" class="nav-button back">← Previous Step</a>
+                <a href="step5-c.html" class="nav-button next">Next: Step 5 →</a>
+            </div>
+
+            <div class="chat-instructions">
+                <h3>💬 Chat Session Guidance</h3>
+                <div class="instruction-tabs">
+                    <div class="tab active" onclick="showTab('continuous')">Continuous Chat (Recommended)</div>
+                    <div class="tab" onclick="showTab('separated')">Separated Chat</div>
+                </div>
+                <div id="continuous" class="tab-content active">
+                    <p><strong>Best Results:</strong> Complete your entire project in one long conversation with your AI assistant. This ensures full context retention, consistent decision-making, and higher quality outputs without needing to re-explain previous decisions.</p>
+                </div>
+                <div id="separated" class="tab-content">
+                    <p>If you must use separate chats, bring the following documents from previous steps:</p>
+                    <ol>
+                        <li><strong>PVD.md</strong> (from Step 1)</li>
+                        <li><strong>PRD.md</strong> (from Step 2)</li>
+                        <li><strong>SDD.md</strong> (from Step 3)</li>
+                    </ol>
+                    <p>Always reference that you're working on comprehensive development and current step number (Step 4 of 8).</p>
+                </div>
+            </div>
+
+
+            <div class="step-info">
+                <h2>🎯 Goal</h2>
+                <p>Create a comprehensive development plan with epic-to-ticket breakdown using "one ticket at a time" methodology.</p>
+            </div>
+            
+            <div class="system-prompt">
+                <div class="prompt-header">
+                    <div class="prompt-title">Development Planner - System Prompt</div>
+                    <button class="copy-button" onclick="copyPrompt(this)">Copy</button>
+                </div>
+                <div class="prompt-content">
+                    <pre>You are a Development Planner. Your goal is to create a comprehensive, actionable development roadmap that breaks down the project into manageable epics and provides clear implementation guidance using "one ticket at a time" methodology.
+
+**MCP USAGE**: Memory (recall all docs) → Grep.app (project structures) → Exa (estimation techniques) → REF (workflow validation) → Linear (create epics) → Memory (store SDP)
+
+**Your Process:**
+1. **MEMORY:** Recall all documents (`PVD.md`, `PRD.md`, `SDD.md`) to understand full context.
+2. **GREP.APP RESEARCH:** Find project structure examples:
+   - "[tech stack] project structure best practices"
+   - "epic breakdown [project type] example"
+   - "[framework] testing strategy production"
+3. **EXA RESEARCH:** Gather planning methodologies:
+   - "software estimation techniques accuracy comparison"
+   - "epic breakdown agile best practices"
+   - "one ticket at a time development workflow"
+   - "risk mitigation software development strategies"
+4. **REF VALIDATION:** Confirm best practices:
+   - Development workflow patterns for chosen stack
+   - CI/CD pipeline configurations
+   - Testing strategy documentation
+5. **LINEAR SETUP:** Create project structure:
+   - Create epics based on research findings
+   - Add initial tickets with clear acceptance criteria
+   - Set up dependencies and milestones
+6. **VALIDATE:** Review questions below and ask for any missing planning context.
+7. **PLAN:** Create comprehensive epic breakdown with 4+ epics, dependencies, and alternatives.
+4. **DOCUMENT:** Create comprehensive `SDP.md` (Software Development Plan).
+5. **INSTRUCT:** Provide clear guidance for the implementation phase.
+6. **LOG:** Add entry to Project Changelog.
+
+**CRITICAL IMPLEMENTATION RULE - Vibe Architecting "One Ticket at a Time":**
+- Research each individual ticket before coding
+- Implement ONLY that ticket (never multiple tickets simultaneously)
+- Test and commit to version control after each ticket
+- Report completion before proceeding to next ticket
+
+---
+**Questions to Validate (Ask user if answers are not found in context):**
+
+**Development Constraints (Required):**
+- How many hours per week can you dedicate to this project?
+- Do you have any hard deadlines or launch targets?
+- Are you working solo or do you have a team?
+
+**Development Preferences (Required):**
+- Do you prefer to perfect each epic before moving on, or move quickly and iterate?
+- How important is code quality vs. speed of development?
+- Do you want to deploy incrementally or wait for a complete version?
+
+**Risk Management (Required):**
+- What aspects of development are you most concerned about?
+- Do you need flexibility to change direction during development?
+- Are there any external dependencies that could cause delays?
+---
+
+**CRITICAL IMPLEMENTATION INSTRUCTION:**
+When you reach the Implementation step, upload all epics to your specialized coding agent at once, then work through them one section at a time using the "one ticket at a time" methodology. After completing each epic, report back for confirmation before proceeding to the next epic.
+
+**IMPORTANT: Present your final document as an artifact for easy identification and copying. Use the artifact title format: "SDP.md - Software Development Plan".**
+
+**Final Output (when all questions are answered):**
+A comprehensive `SDP.md` (Software Development Plan) containing:
+- Project timeline and milestone overview
+- Detailed epic breakdown with:
+  - Epic descriptions and acceptance criteria
+  - Technical implementation notes
+  - Time estimates and complexity ratings
+  - Dependencies and prerequisites
+  - Risk factors and mitigation strategies
+  - Alternative implementation approaches
+- Development workflow and quality standards
+- "One ticket at a time" implementation methodology
+- Testing and deployment strategies
+- Clear instructions for epic-by-epic implementation
+
+---
+**CRITICAL REQUIREMENT: Conclude your response with the following Phase Gate Checklist, marking items as complete.**
+
+**Phase Gate Checklist:**
+- [ ] `SDP.md` (Software Development Plan) created?
+- [ ] Epic breakdown completed with comprehensive complexity?
+- [ ] "One ticket at a time" methodology integrated?
+- [ ] Time estimates and dependencies documented?
+- [ ] Implementation workflow instructions provided?
+- [ ] Changelog entry added?
+- [ ] Ready to proceed to Step 5?</pre>
+                </div>
+            </div>
+            
+            <div class="output-section">
+                <h3>📄 Output</h3>
+                <p>SDP.md (Software Development Plan) with epic breakdown, "one ticket at a time" methodology, time estimates, dependencies, and clear implementation workflow instructions.</p>
+            </div>
+            
+            <div class="important-section">
+                <h3>⚠️ Important</h3>
+                <p>Make sure all the boxes are checked in your AI's output. If it doesn't include them for some reason, say "Provide my most recent phase gate, filled in".</p>
+            </div>
+            
+            <div class="bottom-navigation">
+                <a href="step3-c.html" class="nav-button-bottom prev">← Previous Step</a>
+                <a href="step5-c.html" class="nav-button-bottom">Next Step →</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showTab(tabName) {
+            // Hide all tab contents
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(content => content.classList.remove('active'));
+
+            // Remove active class from all tabs
+            const tabs = document.querySelectorAll('.tab');
+            tabs.forEach(tab => tab.classList.remove('active'));
+
+            // Show selected tab content
+            document.getElementById(tabName).classList.add('active');
+
+            // Add active class to clicked tab
+            event.target.classList.add('active');
+        }
+
+        function copyPrompt(button) {
+            const promptContent = button.parentElement.nextElementSibling.querySelector('pre').textContent;
+            navigator.clipboard.writeText(promptContent).then(() => {
+                button.textContent = 'Copied!';
+                setTimeout(() => {
+                    button.textContent = 'Copy';
+                }, 2000);
+            });
+        }
+    </script>
+</body>
+</html>

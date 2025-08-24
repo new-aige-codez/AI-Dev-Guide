@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Path B Step 5 - Implementation with Claude Code</title>
+    <link rel="stylesheet" href="../css/framework-base.css">
+    <link rel="stylesheet" href="../css/path-b-progress.css">
+</head>
+<body class="step-5">
+    <div class="path-header">
+        <a href="../welcome.html" class="home-icon" title="Return to Home">🏠</a>
+        <h2>Path B - The Strategist</h2>
+    </div>
+    
+    <div class="container">
+        <div class="header">
+            <h1>💻 Step 5: Implementation with Claude Code</h1>
+            <div class="subtitle">Quality-Focused Development | ⏱️ Est. 45-60 minutes</div>
+        </div>
+        
+        <div class="progress-section">
+            <div class="progress-label">Step 5 of 6</div>
+            <div class="progress-container step-5">
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+                <div class="progress-ticks">
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick current"></div>
+                    <div class="tick"></div>
+                </div>
+            </div>
+            <div class="progress-text">Implementation with Claude Code</div>
+        </div>
+        
+        <div class="content">
+            <div class="nav-buttons">
+                <a href="step5-b.html" class="nav-button back">← Previous Step</a>
+                <a href="step6-1-b.html" class="nav-button next">Next: Implementation Sub-steps →</a>
+            </div>
+
+            <div class="chat-instructions">
+                <h3>💬 Chat Session Guidance</h3>
+                <div class="instruction-tabs">
+                    <div class="tab active" onclick="showTab('continuous')">Continuous Chat (Recommended)</div>
+                    <div class="tab" onclick="showTab('separated')">Separated Chat</div>
+                </div>
+                <div id="continuous" class="tab-content active">
+                    <p><strong>Best Results:</strong> Complete your entire project in one long conversation with your AI assistant. This ensures full context retention, consistent decision-making, and higher quality outputs without needing to re-explain previous decisions.</p>
+                </div>
+                <div id="separated" class="tab-content">
+                    <p>If you must use separate chats, bring the following documents from previous steps:</p>
+                    <ol>
+                        <li><strong>PVD.md</strong> (from Step 1)</li>
+                        <li><strong>SDD.md</strong> (from Step 2)</li>
+                        <li><strong>SDP.md</strong> (from Step 3)</li>
+                        <li><strong>RMP.md</strong> (from Step 4)</li>
+                        <li><strong>MAP.md</strong> (from Step 4)</li>
+                    </ol>
+                    <p>Always reference that you're working on strategic development and current step number (Step 5 of 6).</p>
+                </div>
+            </div>
+
+            <div class="step-info">
+                <h2>🎯 Goal</h2>
+                <p>Hand off your comprehensive technical documentation to Claude Code for professional implementation using "one ticket at a time" methodology.</p>
+            </div>
+            
+            <div class="system-prompt">
+                <div class="prompt-header">
+                    <div class="prompt-title">Claude Code Implementation Instructions - System Prompt</div>
+                    <button class="copy-button" onclick="copyToClipboard(this)">Copy</button>
+                </div>
+                <div class="prompt-content">
+                    <pre>You're ready to implement your well-planned application with Claude Code.
+
+**STARTING WITH CLAUDE CODE:**
+1. Open your terminal or command prompt
+2. Navigate to your project directory (or create one)
+3. Type: `claude` to open Claude Code
+
+**IMPLEMENTATION MESSAGE FOR CLAUDE CODE:**
+Paste this to Claude Code:
+
+"I have comprehensive technical specifications for a [YOUR PROJECT TYPE] that needs professional implementation. I've completed detailed planning including architecture and technical research. Here are my documents:
+
+[PASTE YOUR PVD.md HERE]
+[PASTE YOUR SDD.md HERE]
+[PASTE YOUR SDP.md HERE]
+[PASTE YOUR MAP.md HERE]
+
+Please implement this application using quality-focused development practices and 'one ticket at a time' methodology. Build features systematically with proper testing. I'm non-technical, so please explain important decisions clearly."
+
+**Your Process with Claude Code:**
+1. **SHARE:** Provide all documentation to Claude Code
+2. **CLARIFY:** Answer any questions about requirements
+3. **REVIEW:** Watch as Claude Code implements each feature
+4. **TEST:** Claude Code will test features as they're built
+5. **ITERATE:** Request changes or improvements as needed
+6. **DOCUMENT:** Ask Claude Code to document the implementation
+
+**CLAUDE CODE'S DEVELOPMENT APPROACH:**
+- Implements one feature completely before moving to the next
+- Tests each feature thoroughly
+- Commits to version control regularly
+- Explains technical decisions in plain language
+- Follows the architecture outlined in your MAP.md
+
+**QUALITY STANDARDS WITH CLAUDE CODE:**
+Claude Code will ensure:
+- Clean, well-organized code structure
+- Proper error handling
+- Responsive user interface
+- Security best practices
+- Performance optimization
+- Comprehensive testing
+
+---
+**SAMPLE CLAUDE CODE DIALOGUE:**
+
+You: "I have specs for a business application. Here are my planning documents: [paste]"
+
+Claude Code: "I've reviewed your comprehensive specifications. Your architecture is well-planned. Let me start implementing the authentication system first, as outlined in your SDP..."
+
+You: "Great! Can you show me how the login will work?"
+
+Claude Code: "Of course! I'll create a secure login with email/password. Let me implement and test it for you..."
+
+You: "Perfect. Also, make sure it matches the design style from my MAP.md"
+
+Claude Code: "I'll apply the design system you specified. Let me update the UI components..."
+
+---
+
+**DELIVERABLES FROM CLAUDE CODE:**
+- Professional-quality application matching your specifications
+- Well-organized codebase with clear structure
+- Comprehensive testing coverage
+- Development documentation including:
+  - Implementation decisions
+  - Architecture explanations
+  - Testing results
+  - Deployment instructions
+- Version control with detailed commit history
+- README with setup and usage instructions
+
+---
+**IMPLEMENTATION CHECKLIST - Ask Claude Code:**
+
+"Please confirm the following are complete:"
+- [ ] All features from PVD.md implemented?
+- [ ] Architecture follows MAP.md specifications?
+- [ ] Each epic from SDP.md completed?
+- [ ] Testing performed for each feature?
+- [ ] Code follows professional standards?
+- [ ] Documentation created?
+- [ ] Version control up to date?
+- [ ] Application runs without errors?
+
+💡 **Pro Tip:** Ask Claude Code: "Can you walk me through what you've built so far?"</pre>
+                </div>
+            </div>
+            
+            <p><strong>📄 Output:</strong> Professional-quality application built by Claude Code according to your detailed specifications, with comprehensive documentation and testing.</p>
+            
+            <p><strong>⚠️ Important:</strong> Your detailed planning documents give Claude Code everything needed for successful implementation. If confused, remind Claude Code to refer to your MAP.md for architecture guidance.</p>
+            
+            <div class="bottom-navigation">
+                <a href="step5-b.html" class="nav-button-bottom prev">← Previous Step</a>
+                <a href="step6-1-b.html" class="nav-button-bottom">Next Step →</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showTab(tabName) {
+            // Hide all tab contents
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(content => content.classList.remove('active'));
+
+            // Remove active class from all tabs
+            const tabs = document.querySelectorAll('.tab');
+            tabs.forEach(tab => tab.classList.remove('active'));
+
+            // Show selected tab content
+            document.getElementById(tabName).classList.add('active');
+
+            // Add active class to clicked tab
+            event.target.classList.add('active');
+        }
+
+        function copyToClipboard(button) {
+            const promptContent = button.closest('.system-prompt').querySelector('pre');
+            const text = promptContent.textContent;
+
+            navigator.clipboard.writeText(text).then(() => {
+                button.textContent = 'Copied!';
+                button.style.background = 'rgba(40, 167, 69, 0.8)';
+                setTimeout(() => {
+                    button.textContent = 'Copy';
+                    button.style.background = '';
+                }, 2000);
+            }).catch(err => {
+                console.error('Failed to copy text: ', err);
+            });
+        }
+    </script>
+</body>
+</html>

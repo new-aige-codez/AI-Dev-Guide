@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Path C Step 7.3 - Create Claude Code Context</title>
+    <link rel="stylesheet" href="css/framework-base.css">
+    <link rel="stylesheet" href="css/path-c-progress.css">
+</head>
+<body class="step-7">
+    <div class="path-header">
+        <a href="welcome.html" class="home-icon" title="Return to Home">🏠</a>
+        <h2>Path C - The Architect</h2>
+    </div>
+    
+    <div class="container">
+        <div class="header">
+            <h1>📝 Step 7.3: Create Claude Code Context</h1>
+            <div class="subtitle">Comprehensive Enterprise Development</div>
+        </div>
+        
+        <div class="progress-section">
+            <div class="progress-label">Step 7.3 of 8</div>
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+                <div class="progress-ticks">
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick current"></div>
+                    <div class="tick"></div>
+                </div>
+            </div>
+            <div class="progress-text">Claude Context File</div>
+        </div>
+        
+        <div class="content">
+            <div class="nav-buttons">
+                <a href="step7-2-c.html" class="nav-button back">← Previous Step</a>
+                <a href="step8-1-c.html" class="nav-button next">Next: Implementation →</a>
+            </div>
+
+            <div class="chat-instructions">
+                <h3>💬 Chat Session Guidance</h3>
+                <div class="instruction-tabs">
+                    <div class="tab active" onclick="showTab('continuous')">Continuous Chat (Recommended)</div>
+                    <div class="tab" onclick="showTab('separated')">Separated Chat</div>
+                </div>
+                <div id="continuous" class="tab-content active">
+                    <p><strong>Best Results:</strong> Complete your entire project in one long conversation with your AI assistant. This ensures full context retention, consistent decision-making, and higher quality outputs without needing to re-explain previous decisions.</p>
+                </div>
+                <div id="separated" class="tab-content">
+                    <p>If you must use separate chats, bring the following documents from previous steps:</p>
+                    <ol>
+                        <li><strong>PVD.md</strong> (from Step 1)</li>
+                        <li><strong>PRD.md</strong> (from Step 2)</li>
+                        <li><strong>SDD.md</strong> (from Step 3)</li>
+                        <li><strong>SDP.md</strong> (from Step 4)</li>
+                        <li><strong>RMP.md</strong> (from Step 5)</li>
+                        <li><strong>MAP.md</strong> (from Step 6)</li>
+                        <li><strong>CLAUDE_CODE_MASTER.md</strong> (from Step 7.1)</li>
+                        <li><strong>Linear Project URL</strong> (from Step 7.2)</li>
+                    </ol>
+                    <p>Always reference that you're working on comprehensive development and current step number (Step 7.3 of 8).</p>
+                </div>
+            </div>
+
+            <div class="info-section" style="background: #f0fff4; border: 2px solid #28a745; border-radius: 10px; padding: 20px; margin: 20px 0;">
+                <h2>📚 What is CLAUDE.md?</h2>
+                <p><strong>CLAUDE.md</strong> is a special file that Claude Code reads automatically when working in your project. It provides:</p>
+                <ul>
+                    <li><strong>Authoritative Instructions:</strong> CLAUDE.md content is treated as immutable system rules that define operational boundaries</li>
+                    <li><strong>Higher Adherence:</strong> Instructions in CLAUDE.md are followed much more strictly than user prompts</li>
+                    <li><strong>Persistent Context:</strong> Rules maintained throughout entire session, reducing need for repetition</li>
+                    <li><strong>Token Optimization:</strong> Front-loaded context saves tokens by avoiding repeated explanations</li>
+                    <li><strong>Modular Organization:</strong> Clear markdown sections prevent instruction bleeding and improve compliance</li>
+                </ul>
+                <p><strong>Why CLAUDE.md Supremacy Works:</strong></p>
+                <ul>
+                    <li>Claude Code treats CLAUDE.md as system-level configuration rather than user suggestions</li>
+                    <li>Modular sections with clear boundaries ensure instructions don't interfere with each other</li>
+                    <li>Comprehensive upfront context minimizes Claude's guesswork and improves accuracy</li>
+                </ul>
+                <p><strong>Location:</strong> Save this file in your project's root directory as <code>CLAUDE.md</code> (uppercase recommended)</p>
+                <p><strong>Usage:</strong> Claude Code will automatically reference this file throughout development, ensuring consistent behavior across all sessions.</p>
+            </div>
+
+            <div class="step-info">
+                <h2>🎯 Goal</h2>
+                <p>Create a comprehensive CLAUDE.md file that serves as the authoritative source of truth for Claude Code execution, leveraging CLAUDE.md supremacy for maximum adherence.</p>
+                <h3>📋 What This Step Does</h3>
+                <ul>
+                    <li>Creates an authoritative CLAUDE.md with modular sections and clear boundaries</li>
+                    <li>Establishes IMPERATIVE rules that Claude Code MUST follow</li>
+                    <li>Defines exact ticket execution workflow with verification gates</li>
+                    <li>Includes forbidden actions and error handling procedures</li>
+                    <li>Optimizes token usage through comprehensive upfront context</li>
+                    <li>Links to your implementation blueprint and Linear project</li>
+                </ul>
+            </div>
+            
+            <div class="system-prompt">
+                <div class="prompt-header">
+                    <div class="prompt-title">Create Claude Context File - System Prompt</div>
+                    <button class="copy-button" onclick="copyPrompt(this)">Copy</button>
+                </div>
+                <div class="prompt-content">
+                    <pre>Create comprehensive CLAUDE.md context file following enterprise best practices for maximum adherence.
+
+
+MCP USAGE: Memory (recall all context) → Linear (get URL) → Exa.ai web_search_exa (implementation patterns) → Memory (extract specifics from all docs)
+
+
+IMPORTANT: CLAUDE.md instructions are treated as IMMUTABLE SYSTEM RULES. Be comprehensive, directive, and modular.
+
+
+Process:
+1. Extract comprehensive details from PVD, PRD, SDD, SDP, MAP, RMP
+2. Pull specific ticket details from CLAUDE_CODE_MASTER.md
+3. Get Linear URL from previous step
+4. Create authoritative CLAUDE.md with clear section boundaries
+
+
+Required Structure:
+
+```markdown
+# CLAUDE.md - [Project Name] Implementation Rules
+
+This file provides authoritative guidance to Claude Code. ALL instructions are MANDATORY.
+
+## CRITICAL - READ FIRST
+- ALL instructions within this document MUST BE FOLLOWED without exception
+- DO NOT deviate from the EXECUTION_PLAN order under any circumstances
+- DO NOT skip verification steps or proceed if tests fail
+- DO NOT WASTE TOKENS - be succinct and focused
+- ASK FOR CLARIFICATION if any instruction is unclear
+
+## PROJECT_OVERVIEW
+[Comprehensive from PVD: problem statement, target users, core features, vision]
+
+### Key Documents
+- Implementation Blueprint: CLAUDE_CODE_MASTER.md (contains all tickets)
+- Code Patterns Reference: CODE_PATTERNS.md (pre-researched implementations)
+- Linear Project: [URL from Step 7.2]
+- Original Specs: PVD.md, PRD.md, SDD.md, SDP.md
+
+## CODE_PATTERN_REFERENCES
+
+CRITICAL: A CODE_PATTERNS.md file exists with pre-researched implementations.
+
+### MANDATORY WORKFLOW
+1. Before implementing any feature marked "complex" in tickets
+2. Run: `grep -A 10 "relevance:.*[ticket_id]" CODE_PATTERNS.md`
+3. If pattern exists, use it as reference (adapt, don't copy blindly)
+4. If no pattern exists but complexity is high, note for future documentation
+
+File location: ./CODE_PATTERNS.md
+Pattern count: [auto-filled during creation]
+Last updated: [date]
+
+### Priority Patterns (use these first)
+- Authentication: Use pattern 'authentication_jwt_refresh'
+- Database: Use pattern 'database_connection_pooling'
+- Caching: Use pattern 'cache_invalidation_strategy'
+- Security: Refer to security patterns section
+- Error Handling: Use circuit breaker and retry patterns
+
+## EXECUTION_SYSTEM
+
+### IMPERATIVE: Ticket Processing Pipeline
+You MUST follow this EXACT workflow for EVERY ticket:
+
+1. **READ**: Get next ticket from CLAUDE_CODE_MASTER.md EXECUTION_PLAN
+2. **CHECK PATTERNS**: If complexity > medium, check CODE_PATTERNS.md for relevant patterns
+3. **ANALYZE**: Use Serena MCP to understand current codebase structure
+4. **IMPLEMENT**: Complete ALL requirements specified in the ticket (reference patterns when available)
+5. **VERIFY**: Run ALL verification commands - MUST pass 100%
+6. **COMMIT**: Format: "Complete TICKET_XXX: [brief description]"
+7. **UPDATE**: Update Linear ticket status immediately
+8. **REPORT**: Confirm completion before proceeding
+9. **NEXT**: Only move to next ticket after 1-8 complete
+
+### FORBIDDEN ACTIONS
+- Creating files not specified in tickets
+- Modifying code outside ticket scope
+- Skipping any verification step
+- Combining multiple tickets in one commit
+- Adding comments unless specifically required
+- Proceeding after failed tests
+
+## TECHNICAL_SPECIFICATIONS
+
+### Technology Stack
+[Extract from SDD - be specific with versions]
+- Backend: [Framework + version]
+- Database: [DB + version, caching solution]
+- Frontend: [If applicable]
+- Testing: [Framework] with >[X]% coverage requirement
+- Infrastructure: [Hosting, CI/CD]
+
+### Performance Requirements
+[Extract from SDD/PRD]
+- API Response: <[X]ms for all endpoints
+- Database Queries: <[X]ms for all queries
+- Concurrent Users: [Number]
+- Uptime: [Percentage]
+
+### Security Requirements
+[Extract from SDD/MAP]
+- Authentication: [Method]
+- Authorization: [Strategy]
+- Data Encryption: [Requirements]
+- Compliance: [Standards]
+
+## VERIFICATION_GATES
+
+### After EVERY Ticket
+```bash
+# ALL commands MUST pass before proceeding
+[test command]      # Must show 100% pass
+[lint command]      # Must show 0 errors
+[build command]     # Must complete successfully
+[security command]  # If applicable
+```
+
+### Performance Verification
+```bash
+[performance test command if specified]
+```
+
+## TOKEN_OPTIMIZATION
+
+### Reading Code
+- Strip ALL comments when reading files
+- Ignore debug/logging statements
+- Focus only on functional code
+
+### Writing Code
+- Use MultiEdit for multiple changes to same file
+- Batch parallel operations when dependencies allow
+- Be succinct in responses - no explanations unless asked
+
+### Context Management
+- Use /clear between major phases
+- Don't repeat information already in CLAUDE.md
+
+## ERROR_RECOVERY
+
+### When Tests Fail
+1. STOP immediately - do not proceed
+2. Use Serena MCP to analyze failure context
+3. Fix issues following existing patterns
+4. Re-run ALL verification commands
+5. Only proceed when 100% pass
+
+### When Stuck
+1. Report exact error with context
+2. Show what was attempted
+3. Use Exa.ai web_search_exa to find solutions for the specific error
+4. Use Exa.ai deep_researcher_start for complex troubleshooting if needed
+5. Wait for user guidance if research doesn't help
+6. Do NOT guess or try random fixes
+
+## MCP_TOOL_PROTOCOL
+
+### Required Tool Usage
+- **Serena**: ALWAYS before implementing (understand context)
+- **Linear**: ALWAYS after successful verification
+- **Exa.ai web_search_exa**: For finding implementation patterns and troubleshooting
+- **Exa.ai deep_researcher_start**: For complex technical problems
+- **REF**: When working with external libraries
+- **Playwright**: For any UI testing needs
+
+### Tool Sequencing
+1. Serena → understand before coding
+2. Implementation → follow ticket exactly
+3. Verification → must pass all tests
+4. Git commit → atomic, one ticket only
+5. Linear update → mark complete
+
+## PROJECT_CONSTRAINTS
+[Extract from RMP/MAP]
+- Resource limits: [Any constraints]
+- Technical debt: [Known issues to work around]
+- Dependencies: [Version locks or restrictions]
+
+## SUCCESS_VALIDATION
+
+Project is complete when:
+- [ ] All [X] tickets from EXECUTION_PLAN completed
+- [ ] All tests passing with >[X]% coverage
+- [ ] All performance targets met
+- [ ] Zero lint/type errors
+- [ ] Linear shows 100% completion
+- [ ] Security scan passes
+- [ ] Production build successful
+
+## FINAL_IMPERATIVES
+- Quality > Speed: Better to be correct than fast
+- Pattern Matching: Follow existing code patterns exactly
+- Atomic Commits: One ticket = one commit, no exceptions
+- Verification First: Never skip tests to save time
+- Communication: Report status after each ticket
+```
+
+Present as artifact titled "CLAUDE.md - Project Implementation Rules"
+
+REMINDER: Extract actual values from project documents, don't use placeholders.</pre>
+                </div>
+            </div>
+            
+            <div class="output-section">
+                <h3>📄 Output</h3>
+                <p><code>CLAUDE.md</code> file that serves as the authoritative source of truth for Claude Code execution, with modular sections, imperative rules, and comprehensive context.</p>
+            </div>
+            
+            <div class="important-section">
+                <h3>💡 Important Tips</h3>
+                <ul>
+                    <li>Save as <code>CLAUDE.md</code> (uppercase) in your project's root directory for best recognition</li>
+                    <li>This file has higher authority than user prompts - Claude Code will strictly follow these rules</li>
+                    <li>Update specific sections as your project evolves without disrupting other modules</li>
+                    <li>Front-loading comprehensive context here saves tokens throughout development</li>
+                    <li>Include ALL project-specific rules, constraints, and forbidden actions</li>
+                    <li>The more detailed and directive your CLAUDE.md, the better Claude Code's adherence</li>
+                </ul>
+            </div>
+            
+            <div class="bottom-navigation">
+                <a href="step7-2-c.html" class="nav-button-bottom prev">← Previous Step</a>
+                <a href="step8-1-c.html" class="nav-button-bottom">Next Step →</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showTab(tabName) {
+            // Hide all tab contents
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(content => content.classList.remove('active'));
+
+            // Remove active class from all tabs
+            const tabs = document.querySelectorAll('.tab');
+            tabs.forEach(tab => tab.classList.remove('active'));
+
+            // Show selected tab content
+            document.getElementById(tabName).classList.add('active');
+
+            // Add active class to clicked tab
+            event.target.classList.add('active');
+        }
+
+        function copyPrompt(button) {
+            const promptContent = button.parentElement.nextElementSibling.querySelector('pre').textContent;
+            navigator.clipboard.writeText(promptContent).then(() => {
+                button.textContent = 'Copied!';
+                setTimeout(() => {
+                    button.textContent = 'Copy';
+                }, 2000);
+            });
+        }
+    </script>
+</body>
+</html>

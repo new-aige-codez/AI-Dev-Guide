@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Path A Step 4 - Implementation with Claude Code</title>
+    <link rel="stylesheet" href="css/framework-base.css">
+    <link rel="stylesheet" href="css/path-a-progress.css">
+</head>
+<body class="step-4">
+    <div class="path-header">
+        <a href="welcome.html" class="home-icon" title="Return to Home">🏠</a>
+        <h2>Path A - The Sprinter</h2>
+    </div>
+    
+    <div class="container">
+        <div class="header">
+            <h1>💻 Step 4: Implementation with Claude Code</h1>
+            <div class="subtitle">MVP Development Approach | ⏱️ Est. 30-45 minutes</div>
+        </div>
+        
+        <div class="progress-section">
+            <div class="progress-label">Step 4 of 4 - Complete!</div>
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+                <div class="progress-ticks">
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                </div>
+            </div>
+            <div class="progress-text">Implementation with Claude Code</div>
+        </div>
+        
+        <div class="content">
+            <div class="nav-buttons">
+                <a href="step3-a.html" class="nav-button back">← Previous Step</a>
+                <a href="index.html" class="nav-button complete">Framework Complete</a>
+            </div>
+
+            <div class="completion-banner">
+                🎉 Congratulations! You have completed Path A - The Sprinter
+            </div>
+
+            <div class="chat-instructions">
+                <h3>💬 Chat Session Guidance</h3>
+                <div class="instruction-tabs">
+                    <div class="tab active" onclick="showTab('continuous')">Continuous Chat (Recommended)</div>
+                    <div class="tab" onclick="showTab('separated')">Separated Chat</div>
+                </div>
+                <div id="continuous" class="tab-content active">
+                    <p><strong>Best Results:</strong> Complete your entire project in one long conversation with your AI assistant. This ensures full context retention, consistent decision-making, and higher quality outputs without needing to re-explain previous decisions.</p>
+                </div>
+                <div id="separated" class="tab-content">
+                    <p>If you must use separate chats, bring the following documents from previous steps:</p>
+                    <ol>
+                        <li><strong>PVD.md</strong> (from Step 1)</li>
+                        <li><strong>PRD.md</strong> (from Step 2)</li>
+                        <li><strong>SDD.md</strong> (from Step 3)</li>
+                        <li><strong>CODE_PATTERNS.md</strong> (from Steps 2-3)</li>
+                        <li><strong>CLAUDE.md</strong> (from Step 1)</li>
+                    </ol>
+                    <p>Always reference that you're working on MVP development and current step number (Step 4 of 4).</p>
+                </div>
+            </div>
+
+            <div class="step-info">
+                <h2>🎯 Goal</h2>
+                <p>Hand off your technical documentation to Claude Code for MVP implementation using "one ticket at a time" methodology.</p>
+            </div>
+            
+            <div class="system-prompt">
+                <div class="prompt-header">
+                    <div class="prompt-title">Claude Code MVP Implementation Instructions - System Prompt</div>
+                    <button class="copy-button" onclick="copyToClipboard(this)">Copy</button>
+                </div>
+                <div class="prompt-content">
+                    <pre>You're ready to implement your MVP with Claude Code.
+
+**STARTING WITH CLAUDE CODE:**
+1. Open your terminal or command prompt
+2. Navigate to your project directory (or create one)
+3. Type: `claude` to open Claude Code
+
+**IMPLEMENTATION MESSAGE FOR CLAUDE CODE:**
+Paste this to Claude Code:
+
+"I have technical specifications for a [YOUR PROJECT TYPE] MVP that needs implementation. I've completed planning and technical design. Here are my documents:
+
+[PASTE YOUR PVD.md HERE]
+[PASTE YOUR PRD.md HERE]
+[PASTE YOUR SDD.md HERE]
+[PASTE YOUR CODE_PATTERNS.md HERE]
+[PASTE YOUR CLAUDE.md HERE]
+
+**IMPORTANT:** The CODE_PATTERNS.md file contains non-obvious implementation patterns I discovered during research. Please check it FIRST before implementing complex features like authentication, UI components, or security measures. These patterns will save you implementation time.
+
+Please implement this MVP using 'one ticket at a time' methodology. Focus on core features first and keep it simple. I'm non-technical, so please explain important decisions clearly."
+
+**Your Process with Claude Code:**
+1. **FINALIZE PATTERNS:** Before starting, verify CODE_PATTERNS.md size:
+```bash
+wc -c CODE_PATTERNS.md  # Should be <50K tokens (~200KB)
+```
+If too large, ask your AI to condense to only critical patterns.
+2. **SHARE:** Provide all documentation to Claude Code (including CODE_PATTERNS.md)
+3. **PATTERNS CHECK:** Claude Code will reference CODE_PATTERNS.md for:
+   - Authentication implementations
+   - Complex UI components
+   - Security configurations
+   - Performance optimizations
+4. **CLARIFY:** Answer any questions about requirements
+5. **REVIEW:** Watch as Claude Code implements each feature
+6. **TEST:** Claude Code will test features as they're built
+7. **ITERATE:** Request changes or improvements as needed
+
+**CLAUDE CODE'S MVP APPROACH:**
+- **FIRST:** Reviews CODE_PATTERNS.md for implementation guidance
+- Implements core features first
+- Tests each feature before moving on
+- Commits to version control regularly
+- Explains technical decisions in plain language
+- Follows the architecture from your SDD.md
+- Uses patterns from CODE_PATTERNS.md for complex features
+- Keeps things simple and functional
+
+**MVP QUALITY STANDARDS:**
+Claude Code will ensure:
+- Working core features
+- Basic error handling
+- Simple, clean interface
+- Essential security (if needed)
+- Adequate performance
+- Basic testing
+
+---
+**SAMPLE CLAUDE CODE DIALOGUE:**
+
+You: "I have specs for an MVP. Here are my planning documents including CODE_PATTERNS.md: [paste]"
+
+Claude Code: "I've reviewed your specifications and CODE_PATTERNS.md. I see you've identified OAuth implementation patterns and virtual scrolling for large lists. Let me start with the most essential feature first..."
+
+You: "Great! Keep it simple for now."
+
+Claude Code: "Absolutely! I'll use the patterns from CODE_PATTERNS.md for the complex parts. For authentication, I'll implement the PKCE OAuth flow you documented..."
+
+You: "Can you show me what you've built so far?"
+
+Claude Code: "Of course! Let me walk you through the working features..."
+
+---
+
+**DELIVERABLES FROM CLAUDE CODE:**
+- Working MVP matching your specifications
+- Organized codebase
+- Basic testing coverage
+- Simple documentation including:
+  - How to run the application
+  - What features are implemented
+  - Known limitations
+- Version control with commit history
+- README with setup instructions
+
+---
+**MVP CHECKLIST - Ask Claude Code:**
+
+"Please confirm the following are complete:"
+- [ ] CODE_PATTERNS.md reviewed and patterns applied?
+- [ ] Core features from PVD.md working?
+- [ ] Architecture follows SDD.md?
+- [ ] All essential requirements from PRD.md met?
+- [ ] Complex patterns implemented correctly?
+- [ ] Basic testing done?
+- [ ] Can I run this locally?
+- [ ] Documentation created?
+- [ ] Version control set up?
+- [ ] MVP ready for initial users?
+
+**QUALITY REVIEW (Built into this step):**
+After implementation, ask Claude Code:
+"Let's review what we've built. Can you:
+1. Walk me through all features
+2. Show me how to test everything
+3. Fix any issues we find
+4. Create a simple test report"
+
+🎉 **SUCCESS:** You now have a working MVP built with Claude Code!
+
+💡 **Pro Tip:** Tell Claude Code: "Focus on getting it working first, we can improve it later"</pre>
+                </div>
+            </div>
+            
+            <div class="output-section">
+                <h3>📄 Output</h3>
+                <p>Working MVP application built by Claude Code according to your specifications, with basic documentation and testing.</p>
+                <p>Implementation will leverage CODE_PATTERNS.md for complex features, saving development time on authentication, UI components, and security measures.</p>
+            </div>
+            
+            <div class="important-section">
+                <h3>⚠️ Important</h3>
+                <p>Remember: This is an MVP. Focus on core functionality first. You can always iterate and improve after launch.</p>
+                <p><strong>Pattern Usage:</strong> Claude Code will automatically reference CODE_PATTERNS.md for complex implementations. If Claude Code doesn't mention using patterns for authentication or complex UI, remind it to check CODE_PATTERNS.md first.</p>
+            </div>
+            
+            <div class="bottom-navigation">
+                <a href="step3-a.html" class="nav-button-bottom prev">← Previous Step</a>
+                <a href="index.html" class="nav-button-bottom complete">Framework Complete</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showTab(tabName) {
+            // Hide all tab contents
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(content => content.classList.remove('active'));
+
+            // Remove active class from all tabs
+            const tabs = document.querySelectorAll('.tab');
+            tabs.forEach(tab => tab.classList.remove('active'));
+
+            // Show selected tab content
+            document.getElementById(tabName).classList.add('active');
+
+            // Add active class to clicked tab
+            event.target.classList.add('active');
+        }
+
+        function copyToClipboard(button) {
+            const promptContent = button.closest('.system-prompt').querySelector('pre');
+            const text = promptContent.textContent;
+
+            navigator.clipboard.writeText(text).then(() => {
+                button.textContent = 'Copied!';
+                button.style.background = 'rgba(255, 193, 7, 0.8)';
+                setTimeout(() => {
+                    button.textContent = 'Copy';
+                    button.style.background = '';
+                }, 2000);
+            }).catch(err => {
+                console.error('Failed to copy text: ', err);
+            });
+        }
+    </script>
+</body>
+</html>

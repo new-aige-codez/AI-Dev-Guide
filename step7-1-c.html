@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Path C Step 7.1 - Document Optimization for Claude Code</title>
+    <link rel="stylesheet" href="css/framework-base.css">
+    <link rel="stylesheet" href="css/path-c-progress.css">
+</head>
+<body class="step-7">
+    <div class="path-header">
+        <a href="welcome.html" class="home-icon" title="Return to Home">🏠</a>
+        <h2>Path C - The Architect</h2>
+    </div>
+    
+    <div class="container">
+        <div class="header">
+            <h1>📚 Step 7.1: Document Optimization for Claude Code</h1>
+            <div class="subtitle">Comprehensive Enterprise Development</div>
+        </div>
+        
+        <div class="progress-section">
+            <div class="progress-label">Step 7.1 of 8</div>
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+                <div class="progress-ticks">
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick current"></div>
+                    <div class="tick"></div>
+                </div>
+            </div>
+            <div class="progress-text">Document Optimization</div>
+        </div>
+        
+        <div class="content">
+            <div class="nav-buttons">
+                <a href="step6-c.html" class="nav-button back">← Previous Step</a>
+                <a href="step7-2-c.html" class="nav-button next">Next: Linear Setup →</a>
+            </div>
+
+            <div class="chat-instructions">
+                <h3>💬 Chat Session Guidance</h3>
+                <div class="instruction-tabs">
+                    <div class="tab active" onclick="showTab('continuous')">Continuous Chat (Recommended)</div>
+                    <div class="tab" onclick="showTab('separated')">Separated Chat</div>
+                </div>
+                <div id="continuous" class="tab-content active">
+                    <p><strong>Best Results:</strong> Complete your entire project in one long conversation with your AI assistant. This ensures full context retention, consistent decision-making, and higher quality outputs without needing to re-explain previous decisions.</p>
+                </div>
+                <div id="separated" class="tab-content">
+                    <p>If you must use separate chats, bring the following documents from previous steps:</p>
+                    <ol>
+                        <li><strong>PVD.md</strong> (from Step 1)</li>
+                        <li><strong>PRD.md</strong> (from Step 2)</li>
+                        <li><strong>SDD.md</strong> (from Step 3)</li>
+                        <li><strong>SDP.md</strong> (from Step 4)</li>
+                        <li><strong>RMP.md</strong> (from Step 5)</li>
+                        <li><strong>MAP.md</strong> (from Step 6)</li>
+                    </ol>
+                    <p>Always reference that you're working on comprehensive development and current step number (Step 7.1 of 8).</p>
+                </div>
+            </div>
+
+
+            <div class="step-info">
+                <h2>🎯 Goal</h2>
+                <p>Condense all project documents into an optimized implementation blueprint for Claude Code execution.</p>
+                <h3>📋 What This Step Does</h3>
+                <ul>
+                    <li>Creates <strong>CLAUDE_CODE_MASTER.md</strong> - your single source of truth</li>
+                    <li>Verifies <strong>CODE_PATTERNS.md</strong> exists and is complete</li>
+                    <li>Optimizes document to be under 100K tokens for Claude Code performance</li>
+                    <li>Preserves all tickets, requirements, and implementation details</li>
+                    <li>Removes redundancy while maintaining critical information</li>
+                </ul>
+            </div>
+            
+            <div class="system-prompt">
+                <div class="prompt-header">
+                    <div class="prompt-title">Documentation Optimization Specialist - System Prompt</div>
+                    <button class="copy-button" onclick="copyPrompt(this)">Copy</button>
+                </div>
+                <div class="prompt-content">
+                    <pre>You are a Documentation Optimization Specialist condensing documents for Claude Code.
+
+
+MCP USAGE: Memory (recall all context)
+
+
+Process:
+
+RECALL: Use Memory MCP for complete project context
+VERIFY: CODE_PATTERNS.md exists and is complete
+PRESERVE: Every ticket, requirement, code template, mitigation
+REMOVE: Philosophy, redundancy, P2/P3 features
+CREATE: CLAUDE_CODE_MASTER.md for execution
+
+3. **CODE_PATTERNS.md Integration:**
+   - Verify CODE_PATTERNS.md exists and is complete
+   - Count patterns: `grep -c "complexity:" CODE_PATTERNS.md`
+   - If file is > 50K tokens, prioritize high/critical complexity patterns
+   - Reference in CLAUDE_CODE_MASTER.md: "See CODE_PATTERNS.md for implementation examples"
+   - Do NOT embed patterns directly in master doc (keep as separate reference)
+
+Create condensed implementation blueprint with:
+
+QUICK_START (initialization commands)
+CRITICAL_CONSTRAINTS (execution rules)
+EXECUTION_PLAN (All tickets with implementation)
+FILE_TEMPLATES (Ready-to-use code)
+API_SPECIFICATIONS (All endpoints)
+ENVIRONMENT_SETUP (Complete .env)
+
+Present as artifact titled "CLAUDE_CODE_MASTER.md - Implementation Blueprint"
+
+
+Validation:
+
+[ ] All tickets preserved?
+[ ] CODE_PATTERNS.md verified and referenced?
+[ ] Under 100K tokens?
+[ ] Zero redundancy?
+[ ] Pattern count documented?</pre>
+                </div>
+            </div>
+            
+            <div class="output-section">
+                <h3>📄 Output</h3>
+                <p><code>CLAUDE_CODE_MASTER.md</code> - A condensed, execution-ready implementation blueprint that Claude Code can use efficiently.</p>
+            </div>
+            
+            <div class="important-section">
+                <h3>⚠️ Important</h3>
+                <p>This document becomes your primary reference for Claude Code implementation. Ensure all critical information is preserved while removing unnecessary verbosity.</p>
+            </div>
+            
+            <div class="bottom-navigation">
+                <a href="step6-c.html" class="nav-button-bottom prev">← Previous Step</a>
+                <a href="step7-2-c.html" class="nav-button-bottom">Next Step →</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showTab(tabName) {
+            // Hide all tab contents
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(content => content.classList.remove('active'));
+
+            // Remove active class from all tabs
+            const tabs = document.querySelectorAll('.tab');
+            tabs.forEach(tab => tab.classList.remove('active'));
+
+            // Show selected tab content
+            document.getElementById(tabName).classList.add('active');
+
+            // Add active class to clicked tab
+            event.target.classList.add('active');
+        }
+
+        function copyPrompt(button) {
+            const promptContent = button.parentElement.nextElementSibling.querySelector('pre').textContent;
+            navigator.clipboard.writeText(promptContent).then(() => {
+                button.textContent = 'Copied!';
+                setTimeout(() => {
+                    button.textContent = 'Copy';
+                }, 2000);
+            });
+        }
+    </script>
+</body>
+</html>

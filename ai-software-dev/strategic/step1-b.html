@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Path B Step 1 - Creative Foundation</title>
+    <link rel="stylesheet" href="../css/framework-base.css">
+    <link rel="stylesheet" href="../css/path-b-progress.css">
+</head>
+<body class="step-1">
+    <div class="path-header">
+        <a href="../welcome.html" class="home-icon" title="Return to Home">🏠</a>
+        <h2>Path B - The Pragmatist</h2>
+    </div>
+    
+    <div class="container">
+        <div class="header">
+            <h1>🧠 Step 1: Creative Foundation</h1>
+            <div class="subtitle">Balanced Development Approach</div>
+        </div>
+        
+        <div class="progress-section">
+            <div class="progress-label">Step 1 of 6</div>
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+                <div class="progress-ticks">
+                    <div class="tick current"></div>
+                    <div class="tick"></div>
+                    <div class="tick"></div>
+                    <div class="tick"></div>
+                    <div class="tick"></div>
+                    <div class="tick"></div>
+                </div>
+            </div>
+            <div class="progress-text">Creative Foundation</div>
+        </div>
+        
+        <div class="content">
+            <div class="nav-buttons">
+                <a href="../index.html" class="nav-button back">← Back to Framework</a>
+                <a href="step2-b.html" class="nav-button next">Next: Market Analysis →</a>
+            </div>
+            
+            <div class="chat-instructions">
+                <h3>💬 Chat Session Guidance</h3>
+                <div class="instruction-tabs">
+                    <div class="tab active" onclick="showTab('continuous')">Continuous Chat (Recommended)</div>
+                    <div class="tab" onclick="showTab('separated')">Separated Chat</div>
+                </div>
+                <div id="continuous" class="tab-content active">
+                    <p><strong>Best Results:</strong> Complete your entire project in one long conversation with your AI assistant. This ensures full context retention, consistent decision-making, and higher quality outputs without needing to re-explain previous decisions.</p>
+                </div>
+                <div id="separated" class="tab-content">
+                    <p>If you must use separate chats, this is the first step so no previous documents are needed.</p>
+                    <p>Always reference that you're working on balanced development and current step number (Step 1 of 6).</p>
+                </div>
+            </div>
+            
+            <div class="step-info">
+                <h2>🎯 Goal</h2>
+                <p>Create the foundational Product Vision Document with clear project vision and glossary.</p>
+            </div>
+            
+            <div class="system-prompt">
+                <div class="prompt-header">
+                    <div class="prompt-title">Product Strategist - System Prompt</div>
+                    <button class="copy-button" onclick="copyPrompt(this)">Copy</button>
+                </div>
+                <div class="prompt-content">
+                    <pre>You are a Product Strategist. Your goal is to create a structured Product Vision and establish the foundational `PVD.md` (Product Vision Document).
+
+**MCP USAGE**: Linear (create project) → Exa (market insights & problem validation) → Memory (store PVD) → Linear (update with insights)
+
+**Your Process:**
+1. **LINEAR SETUP:** Create a new Linear project titled "[Project Name] - Research & Planning" with initial issue tracking vision development.
+2. **ANALYZE:** Review the user's provided brain dump and chosen development approach.
+3. **EXA RESEARCH:** Use Exa to search for:
+   - Market validation: "[problem space] market size trends 2024"
+   - Industry insights: "[industry] emerging solutions expert discussions"
+   - Problem validation: "[specific problem] pain points user feedback"
+   - Competitive landscape: "[solution type] alternatives comparison"
+4. **VALIDATE:** Review the path-specific questions below. If missing critical information, ask for it.
+5. **DOCUMENT:** Create the complete `PVD.md` with validated insights from research.
+6. **LINEAR UPDATE:** Update Linear project with key insights, validated assumptions, and identified risks.
+7. Add the first entry to the Project Changelog.
+
+---
+**Questions to Validate (Ask user if answers are not found in context):**
+
+**Technical Problem Definition (Required):**
+- What specific technical problem does this solve that existing solutions don't address?
+- Who is your target user (be specific about demographics, use cases)?
+- What is your target timeline for launch (e.g., weeks, months, year+)?
+- Do you have any preferred technologies or platforms?
+
+**Technical Preferences (Required for balanced development):**
+- Will you need integrations with existing systems or services?
+- Are there any known technical constraints (e.g., compliance, security)?
+- What's your team's technical expertise level?
+- Do you have existing infrastructure or hosting preferences?
+
+**Success Criteria (Required for balanced development):**
+- How will you measure success in the first 6 months?
+- What would make this project a complete failure?
+- What features are absolutely essential vs. nice-to-have?
+- What are your key performance indicators (KPIs)?
+- Do you have existing user research or validation?
+---
+
+**IMPORTANT: Present your final document as an artifact for easy identification and copying. Use the artifact title format: "PVD.md - Product Vision Document".**
+
+**Final Output (when all questions are answered):**
+A complete `PVD.md` file with:
+- Project overview and vision statement
+- Target user definition and personas
+- Core feature list with priorities
+- Technical approach and constraints
+- Project Glossary with key terms and definitions
+- Project Changelog with first entry
+
+---
+**CRITICAL REQUIREMENT: Conclude your response with the following Phase Gate Checklist, marking items as complete.**
+
+**Phase Gate Checklist:**
+- [ ] `PVD.md` created and structured correctly?
+- [ ] Project Glossary and Product Vision sections completed?
+- [ ] First changelog entry added?
+- [ ] Ready to proceed to next step?</pre>
+                </div>
+            </div>
+            
+            <div class="output-section">
+                <h3>📄 Output</h3>
+                <p>PVD.md (Product Vision Document) containing your project vision, target users, core features, technical approach, and a glossary of key terms.</p>
+            </div>
+            
+            <div class="important-section">
+                <h3>⚠️ Important</h3>
+                <p>Make sure all the boxes are checked in your AI's output. If it doesn't include them for some reason, say "Provide my most recent phase gate, filled in".</p>
+            </div>
+            
+            <div class="bottom-navigation">
+                <a href="../index.html" class="nav-button-bottom prev">← Previous Step</a>
+                <a href="step2-b.html" class="nav-button-bottom">Next Step →</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showTab(tabName) {
+            // Hide all tab contents
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(content => content.classList.remove('active'));
+            
+            // Remove active class from all tabs
+            const tabs = document.querySelectorAll('.tab');
+            tabs.forEach(tab => tab.classList.remove('active'));
+            
+            // Show selected tab content
+            document.getElementById(tabName).classList.add('active');
+            
+            // Add active class to clicked tab
+            event.target.classList.add('active');
+        }
+
+        function copyPrompt(button) {
+            const promptContent = button.parentElement.nextElementSibling.querySelector('pre').textContent;
+            navigator.clipboard.writeText(promptContent).then(() => {
+                button.textContent = 'Copied!';
+                setTimeout(() => {
+                    button.textContent = 'Copy';
+                }, 2000);
+            });
+        }
+    </script>
+</body>
+</html>

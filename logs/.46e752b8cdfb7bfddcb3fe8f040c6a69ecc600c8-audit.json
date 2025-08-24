@@ -1,0 +1,20 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "C:\\Users\\User\\Documents\\AI Coding\\Consulting-20250811T231338Z-1-001\\Consulting\\logs\\.46e752b8cdfb7bfddcb3fe8f040c6a69ecc600c8-audit.json",
+    "files": [
+        {
+            "date": 1754960563955,
+            "name": "C:\\Users\\User\\Documents\\AI Coding\\Consulting-20250811T231338Z-1-001\\Consulting\\logs\\mcp-puppeteer-2025-08-11.log",
+            "hash": "437546ce62dcbf113935ad3d22941eafb5bbf7b1c3f6d251455294dfe041239c"
+        },
+        {
+            "date": 1755045420284,
+            "name": "C:\\Users\\User\\Documents\\AI Coding\\Consulting-20250811T231338Z-1-001\\Consulting\\logs\\mcp-puppeteer-2025-08-12.log",
+            "hash": "ce91b84d15d29de0ab7297a29cfba1fe92772621985a8cd66613c262a5cc633d"
+        }
+    ],
+    "hashType": "sha256"
+}

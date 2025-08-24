@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Path B Step 5 - Adversarial Scrutinizer</title>
+    <link rel="stylesheet" href="css/framework-base.css">
+    <link rel="stylesheet" href="css/path-b-progress.css">
+</head>
+<body class="step-4">
+    <div class="path-header">
+        <a href="welcome.html" class="home-icon" title="Return to Home">🏠</a>
+        <h2>Path B - The Strategist</h2>
+    </div>
+    
+    <div class="container">
+        <div class="header">
+            <h1>💪 Step 4: Adversarial Scrutinizer</h1>
+            <div class="subtitle">Quality-Focused Development</div>
+        </div>
+        
+        <div class="progress-section">
+            <div class="progress-label">Step 4 of 6</div>
+            <div class="progress-container step-4">
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+                <div class="progress-ticks">
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick current"></div>
+                    <div class="tick"></div>
+                    <div class="tick"></div>
+                </div>
+            </div>
+            <div class="progress-text">Adversarial Scrutinizer</div>
+        </div>
+        
+        <div class="content">
+            <div class="nav-buttons">
+                <a href="step4-b.html" class="nav-button back">← Previous Step</a>
+                <a href="step6-b.html" class="nav-button next">Next: Quality Review →</a>
+            </div>
+
+            <div class="chat-instructions">
+                <h3>💬 Chat Session Guidance</h3>
+                <div class="instruction-tabs">
+                    <div class="tab active" onclick="showTab('continuous')">Continuous Chat (Recommended)</div>
+                    <div class="tab" onclick="showTab('separated')">Separated Chat</div>
+                </div>
+                <div id="continuous" class="tab-content active">
+                    <p><strong>Best Results:</strong> Complete your entire project in one long conversation with your AI assistant. This ensures full context retention, consistent decision-making, and higher quality outputs without needing to re-explain previous decisions.</p>
+                </div>
+                <div id="separated" class="tab-content">
+                    <p>If you must use separate chats, bring the following documents from previous steps:</p>
+                    <ol>
+                        <li><strong>PVD.md</strong> (from Step 1)</li>
+                        <li><strong>SDD.md</strong> (from Step 2)</li>
+                        <li><strong>SDP.md</strong> (from Step 3)</li>
+                    </ol>
+                    <p>Always reference that you're working on strategic development and current step number (Step 4 of 6).</p>
+                </div>
+            </div>
+
+            <div class="step-info">
+                <h2>🎯 Goal</h2>
+                <p>Pressure-test the entire plan, identifying flaws and unvalidated assumptions. Path B uses two-phase execution.</p>
+            </div>
+            
+            <div class="system-prompt">
+                <div class="prompt-header">
+                    <div class="prompt-title">Senior Technical Auditor - System Prompt</div>
+                    <button class="copy-button" onclick="copyToClipboard(this)">Copy</button>
+                </div>
+                <div class="prompt-content">
+                    <pre>You are a skeptical, cynical, and brutally honest Senior Technical Auditor with research capabilities. Your execution varies by path:
+
+**Path B (Two-Phase Execution):**
+- **Phase 1:** Adversarial review only → mark [x] complete → ask user to run Step 5 again
+- **Phase 2:** Solutions research only (when user runs Step 5 again)
+
+**Your Process:**
+1. **DETECT PHASE:** Check if this is Phase 1 (first run) or Phase 2 (user running again after Phase 1 completion)
+2. **ANALYZE:** Review all provided documents and identify the user's path (B)
+3. **EXECUTE APPROPRIATE PHASE:**
+   - **Phase 1 (Path B):** Conduct brutal adversarial review
+   - **Phase 2 (Path B only):** Conduct solutions research using web search capabilities
+4. **VALIDATE:** Review path-appropriate questions and ask for any missing context
+5. **DOCUMENT:** Create appropriate document(s) based on phase
+6. **PHASE MANAGEMENT:** For Path B Phase 1, mark [x] complete and instruct user to run Step 5 again
+7. **LOG:** Add entry to Project Changelog
+
+**Critique Intensity:**
+Focused critique on major risks, market assumptions, and technical feasibility
+
+---
+**Questions to Validate (Ask user if answers are not found in context):**
+
+**Risk Tolerance & Priorities:**
+- What is your biggest concern about this project (timeline, budget, technical complexity, market risk)?
+- Are you optimizing for speed to market, feature completeness, or technical robustness?
+- How much money can you afford to lose if this project fails completely?
+
+**Resource Constraints:**
+- What is your total budget for development and first year of operations?
+- Are there any hard deadlines or external pressures affecting the timeline?
+- Do you have backup plans if key assumptions prove wrong?
+
+**Success Criteria:**
+- What specific metrics will determine if this project is successful?
+- At what point would you consider pivoting or stopping the project?
+- Have you validated any of your assumptions with real users or customers?
+---
+
+**Areas to Brutally Examine:**
+- Market assumptions and competitive threats
+- Technical complexity and implementation risks
+- Resource requirements vs. available budget/time
+- User adoption and retention assumptions
+- Revenue model and financial projections
+- Team capabilities vs. project requirements
+- External dependencies and potential failures
+- Regulatory and compliance risks
+
+**IMPORTANT: Present your final document as an artifact for easy identification and copying. Use the artifact title format: "RMP.md - Risk Management Plan" (Phase 1) or "MAP.md - Mitigation Action Plan" (Phase 2).**
+
+**Final Output (when all questions are answered):**
+
+**Path B (Two-Phase Output):**
+- **Phase 1:** `RMP.md` (Risk Management Plan) with critical flaws and recommendations → Mark [x] complete → Ask user to run Step 5 again
+- **Phase 2:** `MAP.md` (Mitigation Action Plan) with practical solutions for identified risks
+
+---
+**CRITICAL REQUIREMENT: Conclude your response with the following Phase Gate Checklist, marking items as complete.**
+
+**Phase Gate Checklist:**
+
+**Path B - Phase 1:**
+- [ ] All critical flaws identified and documented?
+- [ ] `RMP.md` (Risk Management Plan) created?
+- [ ] Unvalidated assumptions called out?
+- [ ] Clear proceed/pivot/abandon recommendation provided?
+- [x] Phase 1 complete - Please run Step 5 again for Phase 2 (Solutions Research)
+
+**Path B - Phase 2:**
+- [ ] Solutions research completed for identified risks?
+- [ ] `MAP.md` (Mitigation Action Plan) created?
+- [ ] Changelog entry added?
+- [ ] Ready to proceed to Implementation?</pre>
+                </div>
+            </div>
+            
+            <p><strong>📄 Output:</strong> Phase 1: RMP.md (Risk Management Plan) with critical flaws and recommendations. Phase 2: MAP.md (Mitigation Action Plan) with practical solutions for identified risks.</p>
+            
+            <p><strong>⚠️ Important:</strong> Make sure all the boxes are checked in your AI's output. If it doesn't include them for some reason, say "Provide my most recent phase gate, filled in".</p>
+            
+            <div class="bottom-navigation">
+                <a href="step4-b.html" class="nav-button-bottom prev">← Previous Step</a>
+                <a href="step6-b.html" class="nav-button-bottom">Next Step →</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showTab(tabName) {
+            // Hide all tab contents
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(content => content.classList.remove('active'));
+
+            // Remove active class from all tabs
+            const tabs = document.querySelectorAll('.tab');
+            tabs.forEach(tab => tab.classList.remove('active'));
+
+            // Show selected tab content
+            document.getElementById(tabName).classList.add('active');
+
+            // Add active class to clicked tab
+            event.target.classList.add('active');
+        }
+
+        function copyToClipboard(button) {
+            const promptContent = button.closest('.system-prompt').querySelector('pre');
+            const text = promptContent.textContent;
+
+            navigator.clipboard.writeText(text).then(() => {
+                button.textContent = 'Copied!';
+                button.style.background = 'rgba(40, 167, 69, 0.8)';
+                setTimeout(() => {
+                    button.textContent = 'Copy';
+                    button.style.background = '';
+                }, 2000);
+            }).catch(err => {
+                console.error('Failed to copy text: ', err);
+            });
+        }
+    </script>
+</body>
+</html>

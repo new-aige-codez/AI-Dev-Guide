@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Path B Step 5.2 - Project Management Setup with Linear</title>
+    <link rel="stylesheet" href="../css/framework-base.css">
+    <link rel="stylesheet" href="../css/path-b-progress.css">
+</head>
+<body class="step-5">
+    <div class="path-header">
+        <a href="../welcome.html" class="home-icon" title="Return to Home">🏠</a>
+        <h2>Path B - The Pragmatist</h2>
+    </div>
+    
+    <div class="container">
+        <div class="header">
+            <h1>📊 Step 5.2: Project Management Setup with Linear</h1>
+            <div class="subtitle">Balanced Development Approach</div>
+        </div>
+        
+        <div class="progress-section">
+            <div class="progress-label">Step 5.2 of 6</div>
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+                <div class="progress-ticks">
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick completed"></div>
+                    <div class="tick current"></div>
+                    <div class="tick"></div>
+                </div>
+            </div>
+            <div class="progress-text">Linear Project Setup</div>
+        </div>
+        
+        <div class="content">
+            <div class="nav-buttons">
+                <a href="step5-1-b.html" class="nav-button back">← Previous Step</a>
+                <a href="step5-3-b.html" class="nav-button next">Next: Claude Context →</a>
+            </div>
+
+            <div class="chat-instructions">
+                <h3>💬 Chat Session Guidance</h3>
+                <div class="instruction-tabs">
+                    <div class="tab active" onclick="showTab('continuous')">Continuous Chat (Recommended)</div>
+                    <div class="tab" onclick="showTab('separated')">Separated Chat</div>
+                </div>
+                <div id="continuous" class="tab-content active">
+                    <p><strong>Best Results:</strong> Complete your entire project in one long conversation with your AI assistant. This ensures full context retention, consistent decision-making, and higher quality outputs without needing to re-explain previous decisions.</p>
+                </div>
+                <div id="separated" class="tab-content">
+                    <p>If you must use separate chats, bring the following documents from previous steps:</p>
+                    <ol>
+                        <li><strong>PVD.md</strong> (from Step 1)</li>
+                        <li><strong>PRD.md</strong> (from Step 2)</li>
+                        <li><strong>SDD.md</strong> (from Step 3)</li>
+                        <li><strong>SDP.md</strong> (from Step 4)</li>
+                        <li><strong>CLAUDE_CODE_MASTER.md</strong> (from Step 5.1)</li>
+                    </ol>
+                    <p>Always reference that you're working on balanced development and current step number (Step 5.2 of 6).</p>
+                </div>
+            </div>
+
+
+            <div class="step-info">
+                <h2><� Goal</h2>
+                <p>Set up professional project tracking in Linear with all implementation tickets from your Software Development Plan.</p>
+                <h3>=� What This Step Does</h3>
+                <ul>
+                    <li>Creates a new Linear project for your implementation</li>
+                    <li>Imports all tickets from your SDP with proper dependencies</li>
+                    <li>Sets up milestones and project views</li>
+                    <li>Provides professional project tracking throughout development</li>
+                </ul>
+                <p><strong>Note:</strong> Linear is a professional project management tool that integrates directly with Claude Code, allowing you to track progress as you implement.</p>
+            </div>
+            
+            <div class="linear-guidance" style="background: #fff8dc; border: 2px solid #ffa500; border-radius: 10px; padding: 20px; margin: 20px 0;">
+                <h3>=� Detailed Linear Setup Guide</h3>
+                <h4>Authentication Process:</h4>
+                <ol>
+                    <li><strong>First Run:</strong> The AI will detect if Linear needs authentication</li>
+                    <li><strong>Login Link:</strong> You'll receive a Linear login URL - click to authenticate</li>
+                    <li><strong>Browser Auth:</strong> Complete authentication in your browser</li>
+                    <li><strong>Return to Chat:</strong> Once authenticated, the AI will proceed automatically</li>
+                </ol>
+                
+                <h4>What Gets Created:</h4>
+                <ul>
+                    <li><strong>Team/Workspace:</strong> Uses your default Linear workspace</li>
+                    <li><strong>Project:</strong> New project with your app name</li>
+                    <li><strong>Issues:</strong> Each ticket from SDP becomes a Linear issue</li>
+                    <li><strong>Labels:</strong> Priority levels (P0, P1, P2) and epic groupings</li>
+                    <li><strong>Milestones:</strong> Based on your development phases</li>
+                </ul>
+                
+                <h4>Common Issues & Solutions:</h4>
+                <ul>
+                    <li><strong>"Linear MCP not found":</strong> Ensure you ran the installation command</li>
+                    <li><strong>"Authentication failed":</strong> Re-run the prompt, a new auth link will be provided</li>
+                    <li><strong>"Can't create issues":</strong> Check you have write permissions in Linear</li>
+                    <li><strong>"Import incomplete":</strong> Ask AI to continue importing remaining tickets</li>
+                </ul>
+            </div>
+            
+            <div class="system-prompt">
+                <div class="prompt-header">
+                    <div class="prompt-title">Project Management Specialist - System Prompt</div>
+                    <button class="copy-button" onclick="copyPrompt(this)">Copy</button>
+                </div>
+                <div class="prompt-content">
+                    <pre>You are a Project Management Specialist setting up Linear tracking.
+
+
+MCP USAGE: Linear (create project) � Memory (recall tickets)
+
+
+Process:
+
+RECALL: Use Memory MCP for SDP tickets and timeline
+CREATE: Use Linear MCP for project structure
+IMPORT: All tickets with dependencies
+
+Create in Linear:
+
+Project: "[Name] Implementation" with timeline
+Milestones: Foundation, Core Features, Integration
+Issues: Each SDP ticket with estimates and dependencies
+Views: Current Sprint, By Phase, Blocked Items
+
+Output:
+
+[ ] All tickets imported to Linear?
+[ ] Dependencies mapped?
+[ ] Project URL documented?</pre>
+                </div>
+            </div>
+            
+            <div class="output-section">
+                <h3>=� Output</h3>
+                <p>Linear project URL with all tickets imported and organized for tracking.</p>
+            </div>
+            
+            <div class="important-section">
+                <h3>=� Important Tips</h3>
+                <ul>
+                    <li>Save the Linear project URL - you'll need it for the next step</li>
+                    <li>Linear will update automatically as Claude Code completes tickets</li>
+                    <li>You can view progress in Linear's web interface at any time</li>
+                </ul>
+            </div>
+            
+            <div class="bottom-navigation">
+                <a href="step5-1-b.html" class="nav-button-bottom prev">� Previous Step</a>
+                <a href="step5-3-b.html" class="nav-button-bottom">Next Step �</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showTab(tabName) {
+            // Hide all tab contents
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(content => content.classList.remove('active'));
+
+            // Remove active class from all tabs
+            const tabs = document.querySelectorAll('.tab');
+            tabs.forEach(tab => tab.classList.remove('active'));
+
+            // Show selected tab content
+            document.getElementById(tabName).classList.add('active');
+
+            // Add active class to clicked tab
+            event.target.classList.add('active');
+        }
+
+        function copyPrompt(button) {
+            const promptContent = button.parentElement.nextElementSibling.querySelector('pre').textContent;
+            navigator.clipboard.writeText(promptContent).then(() => {
+                button.textContent = 'Copied!';
+                setTimeout(() => {
+                    button.textContent = 'Copy';
+                }, 2000);
+            });
+        }
+    </script>
+</body>
+</html>
