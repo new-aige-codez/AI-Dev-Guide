@@ -27,3 +27,18 @@ npm-debug.log*
 # Backup files
 *.bak
 *.backup
+*-backup.html
+*-old-*.html
+
+# Project-specific exclusions
+logs/
+*.json
+*.ipynb
+CLAUDE.md
+IMPLEMENTATION_LOG.md
+PROGRESS_CHECKPOINT*.md
+DEPLOYMENT_SETUP.md
+WORKING_STATE_BACKUP.md
+update-path-b-files.md
+Unnecessary Files/
+ai-software-dev/
